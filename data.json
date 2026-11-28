@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:44:31.716719Z",
+ "generated_at": "2026-11-28T21:29:52.030016Z",
  "quotes": {
   "NVDA": {
    "p": 150.49,
@@ -632,8 +632,8 @@
    "prev": 1.3113,
    "chg": -0.0014,
    "pct": -0.11,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-11-27T22:30:00Z",
    "open": 1.3107,
    "lo": 1.3094,
@@ -668,8 +668,8 @@
    "prev": 103.67,
    "chg": 0.344,
    "pct": 0.33,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (DX-Y.NYB) — last update failed",
    "ts": "2026-11-27T18:00:00Z",
    "open": 103.83,
    "lo": 103.64,
@@ -811,17 +811,17 @@
    ]
   },
   "BTC": {
-   "p": 59186.9219,
+   "p": 59255.2695,
    "prev": 59866.3711,
-   "chg": -679.4492,
-   "pct": -1.13,
+   "chg": -611.1016,
+   "pct": -1.02,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-11-28T20:44:31.716719Z",
+   "ts": "2026-11-28T21:29:52.030016Z",
    "open": 59866.0664,
    "lo": 58906.4453,
    "hi": 60164.1914,
-   "vol": 13479194624,
+   "vol": 13355227136,
    "h": [
     75747.58,
     74584.65,
@@ -844,7 +844,7 @@
     60378.2,
     60494.71,
     59866.37,
-    59186.92
+    59255.27
    ]
   }
  },
@@ -2226,6 +2226,49 @@
  ],
  "news": [
   {
+   "h": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+   "w": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+   "syms": [
+    "BTC"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-11-28T21:25:53Z",
+   "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+  },
+  {
+   "h": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+   "w": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-11-28T21:17:06Z",
+   "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Le directeur financier de Donegal Group A Inc vend des actions de classe A pour 403.746$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-28T21:16:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-donegal-group-a-inc-vend-des-actions-de-classe-a-pour-403746-93CH-3715001"
+  },
+  {
+   "h": "Le parti au pouvoir à Taïwan progresse aux élections locales surveillées par la Chine",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-28T21:02:40Z",
+   "url": "https://fr.investing.com/news/stock-market-news/le-parti-au-pouvoir-a-taiwan-progresse-aux-elections-locales-surveillees-par-la-chine-93CH-3715000"
+  },
+  {
+   "h": "Le PDG de Donegal Group A Inc vend des actions ordinaires pour 461.424$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-28T21:01:56Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-donegal-group-a-inc-vend-des-actions-ordinaires-pour-461424-93CH-3714998"
+  },
+  {
    "h": "L’Iran presse l’Iraq de résister aux pressions américaines sur le commerce",
    "w": "",
    "syms": [],
@@ -2269,7 +2312,7 @@
    "h": "Police target Le Pen aide in probe over judicial leaks",
    "w": "French far-right leader has denied involvement in allegations that her party received confidential government information",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — europe",
    "ts": "2026-11-28T19:01:25Z",
    "url": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
    "mine": 1
@@ -2291,24 +2334,6 @@
    "url": "https://fr.investing.com/news/forex-news/le-rial-iranien-frole-les-3-millions-pour-un-dollar-sous-le-poids-des-sanctions-3714990"
   },
   {
-   "h": "Le token crypto de World Liberty, soutenu par Trump, chute de 50%",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T18:25:35Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/le-token-crypto-de-world-liberty-soutenu-par-trump-chute-de-50-3714988"
-  },
-  {
-   "h": "L’Indonésie envisage sa première hausse du carburant subventionné en cinq ans",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T18:20:44Z",
-   "url": "https://fr.investing.com/news/stock-market-news/lindonesie-envisage-sa-premiere-hausse-du-carburant-subventionne-en-cinq-ans-93CH-3714987"
-  },
-  {
    "h": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
    "w": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
    "syms": [],
@@ -2317,29 +2342,12 @@
    "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories"
   },
   {
-   "h": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-   "w": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-11-28T18:05:51Z",
-   "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
    "w": "“Retirement is a financial status, not an age.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-11-28T18:03:00Z",
    "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Donegal Mutual Insurance achète 380.819$ d’actions Donegal Group",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T18:02:08Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/donegal-mutual-insurance-achete-380819-dactions-donegal-group-93CH-3714986"
   },
   {
    "h": "UK Department for Work and Pensions hit by cyber attack",
@@ -2386,6 +2394,38 @@
    "src": "MarketWatch",
    "ts": "2026-11-28T15:30:00Z",
    "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T15:29:52.030016Z",
+   "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings"
+  },
+  {
+   "h": "Japan looks to space for security with defense force update",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T15:29:52.030016Z",
+   "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-looks-to-space-for-security-with-defense-force-update"
+  },
+  {
+   "h": "Linear thinking: Can Japan's fastest train speed up inland economies?",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T15:29:52.030016Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies"
+  },
+  {
+   "h": "Itochu poised for Southeast Asian cloud services growth with Malaysia deal",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T15:29:52.030016Z",
+   "url": "https://asia.nikkei.com/business/business-deals/itochu-poised-for-southeast-asian-cloud-services-growth-with-malaysia-deal"
   },
   {
    "h": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -2516,14 +2556,6 @@
    "url": "https://asia.nikkei.com/politics/australian-state-election-provides-dry-run-for-federal-contest"
   },
   {
-   "h": "Japan's Happy Nuts Day bets on US taste for premium peanut butter",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T13:53:42.472808Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japan-s-happy-nuts-day-bets-on-us-taste-for-premium-peanut-butter"
-  },
-  {
    "h": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
    "w": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
    "syms": [],
@@ -2582,30 +2614,6 @@
    "src": "MarketWatch",
    "ts": "2026-11-28T12:30:00Z",
    "url": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T12:03:22.198392Z",
-   "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city"
-  },
-  {
-   "h": "Tokyo leads world in office rent, price growth as employers vie for prime space",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T12:03:22.198392Z",
-   "url": "https://asia.nikkei.com/business/markets/property/tokyo-leads-world-in-office-rent-price-growth-as-employers-vie-for-prime-space"
-  },
-  {
-   "h": "Japan's recruitment of foreign truck drivers at just 4% of goal",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T12:03:22.198392Z",
-   "url": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-recruitment-of-foreign-truck-drivers-at-just-4-of-goal"
   },
   {
    "h": "The outsider from Cannes shaking up France’s presidential race",
@@ -3010,14 +3018,6 @@
    "ts": "2026-11-27T18:26:25Z",
    "url": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-   "w": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-11-27T18:20:32Z",
-   "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html"
   },
   {
    "h": "AI and the decryption nightmare",
