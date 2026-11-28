@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:21:10.091280Z",
+ "generated_at": "2026-11-28T23:16:33.315685Z",
  "quotes": {
   "NVDA": {
    "p": 150.49,
@@ -704,8 +704,8 @@
    "prev": 3535.8,
    "chg": 138.8,
    "pct": 3.93,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (GC=F)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
    "ts": "2026-11-27T18:00:00Z",
    "open": 3590.3,
    "lo": 3549.8999,
@@ -811,17 +811,17 @@
    ]
   },
   "BTC": {
-   "p": 59255.2695,
+   "p": 59375.2109,
    "prev": 59866.3711,
-   "chg": -611.1016,
-   "pct": -1.02,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (BTC-USD) — last update failed",
-   "ts": "2026-11-28T21:29:52.030016Z",
+   "chg": -491.1602,
+   "pct": -0.82,
+   "st": "DELAYED_15M",
+   "src": "Yahoo Finance via yfinance (BTC-USD)",
+   "ts": "2026-11-28T23:16:33.315685Z",
    "open": 59866.0664,
    "lo": 58906.4453,
    "hi": 60164.1914,
-   "vol": 13355227136,
+   "vol": 13261986816,
    "h": [
     75747.58,
     74584.65,
@@ -844,7 +844,7 @@
     60378.2,
     60494.71,
     59866.37,
-    59255.27
+    59375.21
    ]
   }
  },
@@ -2221,6 +2221,30 @@
  ],
  "news": [
   {
+   "h": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
+   "w": "Leurs prix ont déjà progressé de 1,3 % sur un an en novembre, selon les données publiées vendredi par l’Insee. Cette augmentation s’explique notamment par la forte hausse des prix des produits frais, qui ont bondi de 9,4 % par rapport à novembre 2025.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-11-28T22:52:29Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html"
+  },
+  {
+   "h": "Le PDG de Beeline Holdings Inc achète 152.318$ d’actions ordinaires",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-28T22:47:15Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-beeline-holdings-inc-achete-152318-dactions-ordinaires-93CH-3715003"
+  },
+  {
+   "h": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+   "w": "“Our financial and healthcare situation has become increasingly concerning.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-11-28T22:30:00Z",
+   "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories"
+  },
+  {
    "h": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
    "w": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
    "syms": [],
@@ -2329,14 +2353,6 @@
    "url": "https://fr.investing.com/news/stock-market-news/saab-ab-remporte-une-commande-radar-de-450-millions-deuros-en-ukraine-93CH-3714991"
   },
   {
-   "h": "Le rial iranien frôle les 3 millions pour un dollar sous le poids des sanctions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T18:47:50Z",
-   "url": "https://fr.investing.com/news/forex-news/le-rial-iranien-frole-les-3-millions-pour-un-dollar-sous-le-poids-des-sanctions-3714990"
-  },
-  {
    "h": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
    "w": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
    "syms": [],
@@ -2360,6 +2376,30 @@
    "ts": "2026-11-28T17:33:49Z",
    "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
    "mine": 1
+  },
+  {
+   "h": "Through the Lens: Taiwan's democratic spectacle",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T17:16:33.315685Z",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-taiwan-s-democratic-spectacle"
+  },
+  {
+   "h": "Australian state election provides 'dry run' for federal contest",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T17:16:33.315685Z",
+   "url": "https://asia.nikkei.com/politics/australian-state-election-provides-dry-run-for-federal-contest"
+  },
+  {
+   "h": "Hitachi shares stagnate as investors seek fresher growth story",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T17:16:33.315685Z",
+   "url": "https://asia.nikkei.com/business/markets/equities/hitachi-shares-stagnate-as-investors-seek-fresher-growth-story"
   },
   {
    "h": "The Russian billionaire with a secret stake in Tether",
@@ -2490,30 +2530,6 @@
    "url": "https://asia.nikkei.com/business/retail/japan-s-workman-to-open-30-taiwan-stores-by-2030-in-overseas-first"
   },
   {
-   "h": "Mitsubishi Corp. sidesteps China risk with Uzbekistan tungsten deal",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T14:44:31.716719Z",
-   "url": "https://asia.nikkei.com/business/materials/mitsubishi-corp.-sidesteps-china-risk-with-uzbekistan-tungsten-deal"
-  },
-  {
-   "h": "Conservatives wipe out Labor in Australian state election",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T14:44:31.716719Z",
-   "url": "https://asia.nikkei.com/politics/conservatives-wipe-out-labor-in-australian-state-election"
-  },
-  {
-   "h": "Century-old Hong Kong teahouse reinvents 'yum cha' after dark",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T14:44:31.716719Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/century-old-hong-kong-teahouse-reinvents-yum-cha-after-dark"
-  },
-  {
    "h": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
    "w": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
    "syms": [],
@@ -2609,14 +2625,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-11-28T13:00:02Z",
    "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html"
-  },
-  {
-   "h": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "w": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-11-28T13:00:00Z",
-   "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
   },
   {
    "h": "The outsider from Cannes shaking up France’s presidential race",
@@ -2886,14 +2894,6 @@
    "ts": "2026-11-28T05:00:25Z",
    "url": "https://www.ft.com/content/b792f63f-6363-4df0-8063-38417ef6db99?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Pourquoi l’agriculture française tarde à s’adapter au changement climatique : « On le voyait arriver, mais pas aussi brutalement »",
-   "w": "En dehors des solutions de court terme que sont le stockage de l’eau et l’assurance-récolte, la France n’a pas impulsé de transformation de son agriculture, qui est largement dépendante de la météo. La conséquence d’années de gestion de crise et de défiance à l’égard de l’écologie.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-11-28T05:00:20Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/28/pourquoi-l-agriculture-francaise-tarde-a-s-adapter-au-changement-climatique-on-le-voyait-arriver-mais-pas-aussi-brutalement_6816070_3234.html"
   },
   {
    "h": "Five US multinationals pay more tax to Ireland than anywhere else",
