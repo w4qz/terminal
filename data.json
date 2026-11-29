@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:46:47.372583Z",
+ "generated_at": "2026-11-29T15:29:25.667997Z",
  "quotes": {
   "NVDA": {
    "p": 150.49,
@@ -807,17 +807,17 @@
    ]
   },
   "BTC": {
-   "p": 59956.4219,
+   "p": 59839.0195,
    "prev": 59321.4219,
-   "chg": 635.0,
-   "pct": 1.07,
+   "chg": 517.5977,
+   "pct": 0.87,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-11-29T14:46:47.372583Z",
+   "ts": "2026-11-29T15:29:25.667997Z",
    "open": 59322.4531,
    "lo": 58273.0977,
-   "hi": 59979.7461,
-   "vol": 17305735168,
+   "hi": 59944.293,
+   "vol": 17544798208,
    "h": [
     74584.65,
     75223.15,
@@ -840,7 +840,7 @@
     60494.71,
     59866.37,
     59321.42,
-    59956.42
+    59839.02
    ]
   }
  },
@@ -2217,6 +2217,82 @@
  ],
  "news": [
   {
+   "h": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+   "w": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-11-29T15:15:00Z",
+   "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories"
+  },
+  {
+   "h": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+   "w": "Doing nothing and maintaining an even temperament is often the work of gods.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "MarketWatch",
+   "ts": "2026-11-29T15:00:00Z",
+   "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Switzerland votes to ease strict arms export laws",
+   "w": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-11-29T14:57:07Z",
+   "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "No breakthrough in Israel unity government talks",
+   "w": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-11-29T14:54:05Z",
+   "url": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Mobilisation du 1ᵉʳ décembre : « pas d’impact » sur le trafic SNCF et RATP, assurent les deux transporteurs",
+   "w": "Mardi, les 5,8 millions d’agents publics sont appelés à se mobiliser et à faire grève pour de meilleurs salaires ; Deux des principaux syndicats ont appelé le privé à les rejoindre.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-11-29T14:50:27Z",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html"
+  },
+  {
+   "h": "Les investisseurs de Savara Inc attendent les résultats après le retard de la FDA sur MOLBREEVI",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T14:44:52Z",
+   "url": "https://fr.investing.com/news/earnings/les-investisseurs-de-savara-inc-attendent-les-resultats-apres-le-retard-de-la-fda-sur-molbreevi-93CH-3715066"
+  },
+  {
+   "h": "Hub Group : les résultats du T3 peuvent-ils signaler un redressement ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T14:44:30Z",
+   "url": "https://fr.investing.com/news/earnings/hub-group--les-resultats-du-t3-peuventils-signaler-un-redressement--93CH-3715065"
+  },
+  {
+   "h": "Driven Brands face la pression concurrentielle avant ses résultats du 3e trimestre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T14:41:21Z",
+   "url": "https://fr.investing.com/news/earnings/driven-brands-face-la-pression-concurrentielle-avant-ses-resultats-du-3e-trimestre-93CH-3715064"
+  },
+  {
+   "h": "Bitmine Immersion Tech publie ses résultats lundi avec l’ETH en focus",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T14:41:13Z",
+   "url": "https://fr.investing.com/news/earnings/bitmine-immersion-tech-publie-ses-resultats-lundi-avec-leth-en-focus-93CH-3715063"
+  },
+  {
    "h": "Why solo dining is a rising self-care trend",
    "w": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
    "syms": [],
@@ -2294,7 +2370,7 @@
    "w": "A l’approche des négociations sur les prix des produits alimentaires dans la grande distribution, le secteur agricole craint une année 2027 très compliquée pour ses revenus. Les syndicats d’agriculteurs sont partagés sur les actions à mener.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-11-29T13:00:06Z",
+   "ts": "2026-11-29T13:00:04Z",
    "url": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html"
   },
   {
@@ -2411,14 +2487,6 @@
    "url": "https://fr.investing.com/news/economy-news/lopec-saccorde-en-principe-pour-maintenir-les-quotas-petroliers-au-t1-2027-3715052"
   },
   {
-   "h": "Les abonnés Netflix et Amazon au Royaume-Uni pourraient devoir payer la redevance BBC",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T10:27:13Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-abonnes-netflix-et-amazon-au-royaumeuni-pourraient-payer-la-redevance-bbc-3715050"
-  },
-  {
    "h": "« Démocratiser le mécénat, c’est permettre à un commerçant, à un cabinet d’avocats ou à une PME de soutenir un projet culturel qu’aucun ne financerait seul »",
    "w": "La proposition de Jean-Luc Mélenchon, à la tête de La France insoumise, de supprimer les avantages fiscaux attachés au mécénat culturel pénaliserait les associations, selon le consultant en politiques publiques Alexis Gibellini. Il plaide plutôt pour une mutualisation des dons par l’intermédiaire de fondations territoriales.",
    "syms": [],
@@ -2435,12 +2503,28 @@
    "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
   },
   {
-   "h": "Le Pakistan déploie des troupes en Arabie Saoudite face aux tensions régionales",
+   "h": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T09:24:05Z",
-   "url": "https://fr.investing.com/news/economy-news/le-pakistan-deploie-des-troupes-en-arabie-saoudite-face-aux-tensions-regionales-3715048"
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T09:29:25.667997Z",
+   "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido"
+  },
+  {
+   "h": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T09:29:25.667997Z",
+   "url": "https://asia.nikkei.com/business/retail/japan-s-workman-to-open-30-taiwan-stores-by-2030-in-overseas-first"
+  },
+  {
+   "h": "Japan looks to space for security with defense force update",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T09:29:25.667997Z",
+   "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-looks-to-space-for-security-with-defense-force-update"
   },
   {
    "h": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -2483,14 +2567,6 @@
    "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html"
   },
   {
-   "h": "Quel est l’impact sur le PIB de l’accord de rapprochement entre le Royaume-Uni et l’UE ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T08:30:09Z",
-   "url": "https://fr.investing.com/news/stock-market-news/quel-est-limpact-sur-le-pib-de-laccord-de-rapprochement-entre-le-royaumeuni-et-lue--3715045"
-  },
-  {
    "h": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
    "w": "",
    "syms": [],
@@ -2513,14 +2589,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-11-29T07:50:28.574937Z",
    "url": "https://asia.nikkei.com/business/food-beverage/century-old-hong-kong-teahouse-reinvents-yum-cha-after-dark"
-  },
-  {
-   "h": "La Corée du Sud envisage de doubler son fonds de soutien boursier à 15 milliards $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T07:31:36Z",
-   "url": "https://fr.investing.com/news/stock-market-news/la-coree-du-sud-envisage-de-doubler-son-fonds-de-soutien-boursier-a-20000-milliards-de-wons-3715043"
   },
   {
    "h": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
@@ -2580,32 +2648,6 @@
    "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
   },
   {
-   "h": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-29T05:38:56.903874Z",
-   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show"
-  },
-  {
-   "h": "Who benefits most from Singapore's Saudi oil deal?",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-29T05:38:56.903874Z",
-   "url": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal"
-  },
-  {
-   "h": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-29T05:38:56.903874Z",
-   "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city"
-  },
-  {
    "h": "AI disruption prompts US law firms to delay private equity deals",
    "w": "Investors seek assurance that firms will adapt to the technology with new billing practices",
    "syms": [],
@@ -2619,7 +2661,7 @@
    "w": "Alors qu’une grave crise du logement touche la France, « Le Monde » a enquêté sur la fraude aux meublés touristiques, et dénombré pour la première fois les annonces illégales dans la capitale. Grâce à la complicité passive des plateformes de location, il est très facile de contourner la loi.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-11-29T05:00:52Z",
+   "ts": "2026-11-29T05:00:46Z",
    "url": "https://www.lemonde.fr/societe/video/2026/11/29/fraude-sur-airbnb-enquete-sur-les-milliers-d-annonces-illegales-que-la-plateforme-laisse-prosperer_6816241_3224.html"
   },
   {
@@ -2724,7 +2766,7 @@
    "h": "China warns Taiwan over ‘secessionist’ forces after local elections",
    "w": "Ruling DPP falls short of upset win in Taipei that would have boosted Taiwanese president’s re-election bid",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — emerging markets",
    "ts": "2026-11-29T04:34:43Z",
    "url": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1",
    "mine": 1
@@ -2743,7 +2785,7 @@
    "h": "China’s green energy trading revolution",
    "w": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — economy",
    "ts": "2026-11-29T01:16:40Z",
    "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
    "mine": 1
@@ -2809,14 +2851,6 @@
    "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories"
   },
   {
-   "h": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "w": "“Retirement is a financial status, not an age.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-11-28T18:03:00Z",
-   "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories"
-  },
-  {
    "h": "UK Department for Work and Pensions hit by cyber attack",
    "w": "Agency says it has taken most of its online services down while it investigates",
    "syms": [],
@@ -2843,16 +2877,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-11-28T16:00:33Z",
    "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html"
-  },
-  {
-   "h": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-   "w": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-11-28T16:00:00Z",
-   "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories"
   },
   {
    "h": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
@@ -2925,14 +2949,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/11/28/l-horlogerie-suisse-rattrapee-par-les-faiblesses-de-sa-strategie-de-montee-en-gamme_6816102_3234.html"
   },
   {
-   "h": "« Etablir une règle d’or budgétaire n’ôtera pas le besoin de relever l’âge de la retraite ou d’augmenter le temps de travail »",
-   "w": "Le ralliement à la « règle d’or » est une formidable reconnaissance pour l’Union européenne, mais les responsables politiques français qui la défendent ignorent manifestement les engagements économiques qui en découlent, observe l’ancienne députée européenne Sylvie Goulard, dans une tribune au « Monde ».",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-11-28T11:00:15Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html"
-  },
-  {
    "h": "El Guapo’s last gasp?",
    "w": "The polls look grim for Pedro Sánchez — but a rightwing coalition won’t be smooth sailing if his opponents triumph",
    "syms": [],
@@ -2948,15 +2964,6 @@
    "src": "myFT — middle east north africa",
    "ts": "2026-11-28T10:14:12Z",
    "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "The NBA sets sights on Europe’s arenas",
-   "w": "Plus, the executive trying to heal French football, and more",
-   "syms": [],
-   "src": "myFT — companies",
-   "ts": "2026-11-28T09:13:37Z",
-   "url": "https://www.ft.com/content/d65da83d-afec-4f32-8e25-65a8a566d649?syn-25a6b1a6=1",
    "mine": 1
   },
   {
@@ -3021,15 +3028,6 @@
    "src": "myFT — europe",
    "ts": "2026-11-28T05:00:32Z",
    "url": "https://www.ft.com/content/2771d3f4-f6c3-4a50-a8e7-24e0fa919648?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Pedro Sánchez: the partisan warrior fighting to the last",
-   "w": "Spain’s socialist prime minister is a political survivor — but anger over migration and housing could mark the end of his tenure",
-   "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-11-28T05:00:32Z",
-   "url": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1",
    "mine": 1
   },
   {
