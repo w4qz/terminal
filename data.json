@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:34:33.981560Z",
+ "generated_at": "2026-11-29T07:54:44.905783Z",
  "quotes": {
   "NVDA": {
    "p": 150.49,
@@ -807,19 +807,18 @@
    ]
   },
   "BTC": {
-   "p": 59453.6992,
-   "prev": 59866.3711,
-   "chg": -412.6719,
-   "pct": -0.69,
+   "p": 59347.2109,
+   "prev": 59321.4219,
+   "chg": 25.7891,
+   "pct": 0.04,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-11-29T06:34:33.981560Z",
+   "ts": "2026-11-29T07:54:44.905783Z",
    "open": 59322.4531,
    "lo": 59113.0,
    "hi": 59547.8516,
-   "vol": 12671093760,
+   "vol": 11397898240,
    "h": [
-    75747.58,
     74584.65,
     75223.15,
     73720.12,
@@ -840,7 +839,8 @@
     60378.2,
     60494.71,
     59866.37,
-    59453.7
+    59321.42,
+    59347.21
    ]
   }
  },
@@ -1145,9 +1145,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6381517144064,
-   "pe": 14.1828,
-   "fpe": 15.7964,
+   "mcap": 6386355273728,
+   "pe": 14.1935,
+   "fpe": 15.8084,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1155,7 +1155,7 @@
    "shares": 241907400000,
    "beta": -0.022,
    "div": 1.36,
-   "divYield": 5.155,
+   "divYield": 5.152,
    "target": 30.0389,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -1171,7 +1171,7 @@
    "cash": 247142006784,
    "debt": 360191000576,
    "fcf": 343484628992,
-   "w52lo": 0.0,
+   "w52lo": 23.29,
    "w52hi": 27.96,
    "evEbitda": 7.48,
    "earnTs": 1793707200,
@@ -2217,6 +2217,57 @@
  ],
  "news": [
   {
+   "h": "La Corée du Sud envisage de doubler son fonds de soutien boursier à 20.000 milliards de wons",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T07:31:36Z",
+   "url": "https://fr.investing.com/news/stock-market-news/la-coree-du-sud-envisage-de-doubler-son-fonds-de-soutien-boursier-a-20000-milliards-de-wons-3715043"
+  },
+  {
+   "h": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
+   "w": "Le cumul de l’allocation aux adultes handicapés et de l’allocation de solidarité spécifique va prendre fin après dix ans de dérogation, faisant perdre 600 euros par mois à près de 8 000 bénéficiaires, souvent âgés et éloignés de l’emploi.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-11-29T07:00:04Z",
+   "url": "https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html"
+  },
+  {
+   "h": "Albanese under pressure after Labor wiped out in Australian state election",
+   "w": "Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-11-29T06:23:41Z",
+   "url": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Le cours du Bitcoin oscille autour de 59.000$ alors que les pertes des investisseurs alimentent le débat sur le plancher du marché",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T06:15:29Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-oscille-autour-de-59000-alors-que-le-debat-sur-le-plancher-sintensifie-3715041"
+  },
+  {
+   "h": "K-beauty’s global boom draws investors — but can the growth last?",
+   "w": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-11-29T06:00:02Z",
+   "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
+  },
+  {
+   "h": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+   "w": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-11-29T06:00:02Z",
+   "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+  },
+  {
    "h": "Les dépenses en ligne du Black Friday bondissent de 11% à un record de 13,1 milliards $",
    "w": "",
    "syms": [],
@@ -2238,7 +2289,7 @@
    "h": "AI disruption prompts US law firms to delay private equity deals",
    "w": "Investors seek assurance that firms will adapt to the technology with new billing practices",
    "syms": [],
-   "src": "myFT — us",
+   "src": "myFT — world",
    "ts": "2026-11-29T05:01:08Z",
    "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
    "mine": 1
@@ -2260,21 +2311,30 @@
    "url": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html"
   },
   {
-   "h": "Geely aims to more than double UK sales despite trade barrier threat",
-   "w": "Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models",
-   "syms": [],
-   "src": "myFT — world uk",
-   "ts": "2026-11-29T05:00:18Z",
-   "url": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "EU weighs rollover of pandemic-era debt to secure budget deal",
    "w": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
    "syms": [],
-   "src": "myFT — economy",
+   "src": "myFT — europe",
    "ts": "2026-11-29T05:00:18Z",
    "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Spain’s far right edges towards power as voters go to the polls",
+   "w": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-11-29T05:00:18Z",
+   "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Geely aims to more than double UK sales despite trade barrier threat",
+   "w": "Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-11-29T05:00:18Z",
+   "url": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
    "mine": 1
   },
   {
@@ -2287,10 +2347,19 @@
    "mine": 1
   },
   {
+   "h": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+   "w": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-11-29T05:00:11Z",
+   "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+   "mine": 1
+  },
+  {
    "h": "Businesses are embracing AI — the UK hopes its economy will feel the benefit",
    "w": "Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
    "syms": [],
-   "src": "myFT — world uk",
+   "src": "myFT — world",
    "ts": "2026-11-29T05:00:11Z",
    "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
    "mine": 1
@@ -2320,15 +2389,6 @@
    "src": "myFT — companies",
    "ts": "2026-11-29T05:00:11Z",
    "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-   "w": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
-   "syms": [],
-   "src": "myFT — companies",
-   "ts": "2026-11-29T05:00:11Z",
-   "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
    "mine": 1
   },
   {
@@ -2417,20 +2477,36 @@
    "url": "https://fr.investing.com/news/economy-news/la-chine-renouvelle-ses-appels-a-la-reunification-avec-taiwan-3715028"
   },
   {
-   "h": "7 actions françaises en hausse cette année avec encore jusqu’à +67% de potentiel",
+   "h": "'Plan B' spreads as countries hedge against great-power deals",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T03:11:39Z",
-   "url": "https://fr.investing.com/news/stock-market-news/7-actions-francaises-en-hausse-cette-annees-avec-encore-jusqua-67-de-potentiel-3715027"
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T01:54:44.905783Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/plan-b-spreads-as-countries-hedge-against-great-power-deals"
   },
   {
-   "h": "Ces 11 actions US favorites des analystes pourraient toutes exploser de plus de 80%",
+   "h": "A school for North Korean defector children tests South Korean tolerance",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T03:05:43Z",
-   "url": "https://fr.investing.com/news/stock-market-news/ces-11-actions-us-favorites-des-analystes-pourraient-toutes-exploser-de-plus-de-80-3715025"
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T01:54:44.905783Z",
+   "url": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance"
+  },
+  {
+   "h": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T01:54:44.905783Z",
+   "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings"
+  },
+  {
+   "h": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T01:54:44.905783Z",
+   "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city"
   },
   {
    "h": "China’s green energy trading revolution",
@@ -2516,30 +2592,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html"
   },
   {
-   "h": "Through the Lens: Taiwan's democratic spectacle",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T22:37:01.975519Z",
-   "url": "https://asia.nikkei.com/photos/through-the-lens-taiwan-s-democratic-spectacle"
-  },
-  {
-   "h": "Century-old Hong Kong teahouse reinvents 'yum cha' after dark",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T22:37:01.975519Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/century-old-hong-kong-teahouse-reinvents-yum-cha-after-dark"
-  },
-  {
-   "h": "Australian state election provides 'dry run' for federal contest",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T22:37:01.975519Z",
-   "url": "https://asia.nikkei.com/politics/australian-state-election-provides-dry-run-for-federal-contest"
-  },
-  {
    "h": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
    "w": "“Our financial and healthcare situation has become increasingly concerning.”",
    "syms": [],
@@ -2564,14 +2616,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-11-28T21:25:53Z",
    "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
-  },
-  {
-   "h": "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T21:25:51.537741Z",
-   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch"
   },
   {
    "h": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
@@ -2843,28 +2887,12 @@
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
   },
   {
-   "h": "« “GTA VI” joue un rôle de déclencheur » : pourquoi la PlayStation 5 est en rupture de stock",
-   "w": "Entre le succès du titre de Rockstar Games et la hausse des prix des composants informatiques, les consoles de jeux vidéo les plus récentes sont quasiment introuvables en magasin à l’approche des fêtes de fin d’année.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-11-28T07:00:16Z",
-   "url": "https://www.lemonde.fr/pixels/article/2026/11/28/gta-vi-joue-un-role-de-declencheur-pourquoi-la-playstation-5-est-en-rupture-de-stock_6816081_4408996.html"
-  },
-  {
    "h": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
    "w": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-11-28T06:00:01Z",
    "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
-  },
-  {
-   "h": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-   "w": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-11-28T06:00:01Z",
-   "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html"
   },
   {
    "h": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
@@ -2885,19 +2913,10 @@
    "mine": 1
   },
   {
-   "h": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-   "w": "At least six vessels have been victims of ‘double tapping’ in the past two months",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-11-28T05:00:41Z",
-   "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "Row erupts over plan to make next NHS chief one of highest-paid civil servants",
    "w": "NHS England says it has not been able to advertise the role amid finger-pointing in government departments",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2026-11-28T05:00:41Z",
    "url": "https://www.ft.com/content/7167cdb4-d905-44ea-bee8-0d686e375fae?syn-25a6b1a6=1",
    "mine": 1
@@ -2908,9 +2927,18 @@
    "syms": [
     "UKX"
    ],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2026-11-28T05:00:41Z",
    "url": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+   "w": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+   "syms": [],
+   "src": "myFT — middle east north africa",
+   "ts": "2026-11-28T05:00:41Z",
+   "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
    "mine": 1
   },
   {
@@ -3013,24 +3041,6 @@
    "mine": 1
   },
   {
-   "h": "AI agents are coming for big business",
-   "w": "The technology could unleash much greater competition. But users are wary of giving away too much",
-   "syms": [],
-   "src": "myFT — technology",
-   "ts": "2026-11-28T05:00:14Z",
-   "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "The power of clicking ‘cancel’",
-   "w": "Why do companies offer discounts and deals the moment you threaten to leave? And can customers use this information to their advantage?",
-   "syms": [],
-   "src": "myFT — technology",
-   "ts": "2026-11-28T05:00:13Z",
-   "url": "https://www.ft.com/content/bafa0748-8762-4810-8441-bbf32ccbe4dc",
-   "mine": 1
-  },
-  {
    "h": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
    "w": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
    "syms": [],
@@ -3045,14 +3055,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-11-27T18:46:20Z",
    "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html"
-  },
-  {
-   "h": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-   "w": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-11-27T16:43:14Z",
-   "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
   },
   {
    "h": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
