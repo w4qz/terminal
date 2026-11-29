@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:21:48.015226Z",
+ "generated_at": "2026-11-29T20:21:39.034735Z",
  "quotes": {
   "NVDA": {
    "p": 150.49,
@@ -264,8 +264,8 @@
    "prev": 57499.1602,
    "chg": 1211.9492,
    "pct": 2.11,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^N225)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^N225) — last update failed",
    "ts": "2026-11-27T06:30:00Z",
    "open": 57669.7891,
    "lo": 57447.1602,
@@ -600,7 +600,7 @@
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-11-27T22:15:00Z",
    "open": 159.515,
-   "lo": 159.48,
+   "lo": 159.453,
    "hi": 159.549,
    "h": [
     157.8,
@@ -624,7 +624,7 @@
     159.26,
     159.21,
     159.28,
-    159.52
+    159.46
    ]
   },
   "GBPUSD": {
@@ -807,17 +807,17 @@
    ]
   },
   "BTC": {
-   "p": 60481.6094,
+   "p": 60148.0898,
    "prev": 59321.4219,
-   "chg": 1160.1875,
-   "pct": 1.96,
+   "chg": 826.668,
+   "pct": 1.39,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-11-29T19:21:48.015226Z",
+   "ts": "2026-11-29T20:21:39.034735Z",
    "open": 59322.4531,
    "lo": 58273.0977,
    "hi": 60699.0312,
-   "vol": 18839252992,
+   "vol": 19125731328,
    "h": [
     74584.65,
     75223.15,
@@ -840,7 +840,7 @@
     60494.71,
     59866.37,
     59321.42,
-    60481.61
+    60148.09
    ]
   }
  },
@@ -852,9 +852,9 @@
    "industry": "Consumer Electronics",
    "ccy": "USD",
    "mcap": 5210368901120,
-   "pe": 39.9265,
+   "pe": 39.6177,
    "fpe": 33.9118,
-   "eps": 8.98,
+   "eps": 9.05,
    "feps": 10.5727,
    "revTTM": 478833999872,
    "netIncome": 132175003648,
@@ -2217,6 +2217,110 @@
  ],
  "news": [
   {
+   "h": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "w": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-11-29T20:10:34Z",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+  },
+  {
+   "h": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+   "w": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-11-29T20:05:52Z",
+   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+  },
+  {
+   "h": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+   "w": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-11-29T19:55:37Z",
+   "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html"
+  },
+  {
+   "h": "Un administrateur de Pinnacle Financial Partners achète des actions pour 49.305$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:51:51Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-pinnacle-financial-partners-achete-des-actions-pour-49305-93CH-3715097"
+  },
+  {
+   "h": "La directrice marketing d’Anterix Inc cède des actions pour 678.997$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:51:12Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-marketing-danterix-inc-cede-des-actions-pour-678997-93CH-3715096"
+  },
+  {
+   "h": "Le directeur juridique de Coherent Inc vend des actions pour 154.660$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:47:39Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-de-coherent-inc-vend-des-actions-pour-154660-93CH-3715095"
+  },
+  {
+   "h": "Le directeur juridique d’Anterix Inc vend des actions pour 372.262$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:47:31Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-danterix-inc-vend-des-actions-pour-372262-93CH-3715094"
+  },
+  {
+   "h": "Un administrateur d’Angel Studios Inc achète pour 2,5 millions $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:47:25Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dangel-studios-inc-achete-pour-25-millions--dactions-93CH-3715093"
+  },
+  {
+   "h": "Le directeur de NWPX Infrastructure Michael Franson cède des actions pour 368.562$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:46:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-nwpx-infrastructure-michael-franson-cede-des-actions-pour-368562-93CH-3715092"
+  },
+  {
+   "h": "Un dirigeant de Zoom Video Communications Inc vend des actions pour 248.140$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:33:14Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-zoom-video-communications-inc-vend-des-actions-pour-248140-93CH-3715091"
+  },
+  {
+   "h": "Un actionnaire majeur achète pour 23,7M$ d’actions Group 1 Automotive",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:32:59Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-achete-pour-237m-dactions-group-1-automotive-93CH-3715090"
+  },
+  {
+   "h": "Un administrateur d’Advanced Flower Capital achète pour 121.100$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:32:27Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dadvanced-flower-capital-achete-pour-121100-dactions-93CH-3715089"
+  },
+  {
+   "h": "Un administrateur d’Anterix Inc vend des actions pour 209.575$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T19:32:09Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-danterix-inc-vend-des-actions-pour-209575-93CH-3715088"
+  },
+  {
    "h": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
    "w": "“My wife stopped working outside the home in 1970.”",
    "syms": [],
@@ -2226,12 +2330,12 @@
   },
   {
    "h": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
-   "w": "Réunis dimanche à Vienne, l’Arabie saoudite et ses partenaires de l’alliance pétrolière ont échoué à trancher un débat épineux sur les capacités d’extraction de chacun des pays membres.",
+   "w": "Réunis dimanche à Vienne, l’Arabie saoudite et ses partenaires de l’alliance pétrolière ont échoué, dimanche, à trancher un débat épineux sur les capacités d’extraction de chacun des pays membres.",
    "syms": [
     "BRENT"
    ],
    "src": "Le Monde — Économie",
-   "ts": "2026-11-29T19:11:11Z",
+   "ts": "2026-11-29T19:11:09Z",
    "url": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html"
   },
   {
@@ -2253,55 +2357,15 @@
    "url": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html"
   },
   {
-   "h": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "w": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-11-29T18:46:46Z",
-   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
-  },
-  {
-   "h": "Quelles stratégies ont le mieux et le moins bien performé au T3 2026 ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T18:41:41Z",
-   "url": "https://fr.investing.com/news/stock-market-news/quelles-strategies-ont-le-mieux-et-le-moins-bien-performe-au-t3-2026--3715083"
-  },
-  {
-   "h": "Un dirigeant de Viavi Solutions cède des actions pour 429.877$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T18:17:04Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-viavi-solutions-cede-des-actions-pour-429877-93CH-3715080"
-  },
-  {
-   "h": "Une dirigeante de Magnite Inc vend des actions pour 335.928$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T18:17:04Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-dirigeante-de-magnite-inc-vend-des-actions-pour-335928-93CH-3715081"
-  },
-  {
    "h": "Nvidia’s governance back in spotlight as Huang heads to Washington",
    "w": "Chipmaker’s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
    "syms": [
     "NVDA"
    ],
-   "src": "myFT — economy",
+   "src": "myFT — world",
    "ts": "2026-11-29T18:15:03Z",
    "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Le directeur financier de J.Jill Inc cède des actions pour 297.298$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T18:02:18Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-jjill-inc-cede-des-actions-pour-297298-93CH-3715079"
   },
   {
    "h": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
@@ -2310,54 +2374,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-11-29T17:54:57Z",
    "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
-  },
-  {
-   "h": "Des entités DST Global cèdent pour 2,09 millions $ d’actions Chime Financial",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T17:47:22Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/des-entites-dst-global-cedent-pour-209-millions--dactions-chime-financial-93CH-3715078"
-  },
-  {
-   "h": "Des entités DST Global cèdent pour 2,1 millions $ d’actions Chime Financial",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T17:32:34Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/des-entites-dst-global-cedent-pour-21-millions--dactions-chime-financial-93CH-3715077"
-  },
-  {
-   "h": "Un groupe détenant 10% d’Amalgamated Financial cède des actions pour 3,8M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T17:32:19Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-groupe-detenant-10-damalgamated-financial-cede-des-actions-pour-38m-93CH-3715076"
-  },
-  {
-   "h": "Le groupe Workers United cède pour 3,8 M$ d’actions Amalgamated Bank",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T17:17:24Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-groupe-workers-united-cede-pour-38-m-dactions-amalgamated-bank-93CH-3715075"
-  },
-  {
-   "h": "Le conseiller juridique de Banc of California vend des actions pour 192.847$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T17:17:14Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-conseiller-juridique-de-banc-of-california-vend-des-actions-pour-192847-93CH-3715074"
-  },
-  {
-   "h": "Les États-Unis renforceront les contrôles à l’export si des puces atteignent la Chine",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-29T16:48:01Z",
-   "url": "https://fr.investing.com/news/company-news/les-etatsunis-renforceront-les-controles-a-lexport-si-des-puces-atteignent-la-chine-3715072"
   },
   {
    "h": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -2469,6 +2485,40 @@
    "src": "MarketWatch",
    "ts": "2026-11-29T14:37:00Z",
    "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Taiwan's party chairs are the big local election winners",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T14:21:39.034735Z",
+   "url": "https://asia.nikkei.com/opinion/taiwan-s-party-chairs-are-the-big-local-election-winners"
+  },
+  {
+   "h": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T14:21:39.034735Z",
+   "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido"
+  },
+  {
+   "h": "Who benefits most from Singapore's Saudi oil deal?",
+   "w": "",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T14:21:39.034735Z",
+   "url": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal"
+  },
+  {
+   "h": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-29T14:21:39.034735Z",
+   "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city"
   },
   {
    "h": "A stock-market bottom could be forming — but the Fed remains a wild card",
@@ -2604,14 +2654,6 @@
    "url": "https://asia.nikkei.com/photos/through-the-lens-taiwan-s-democratic-spectacle"
   },
   {
-   "h": "Conservatives wipe out Labor in Australian state election",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-29T12:10:18.767066Z",
-   "url": "https://asia.nikkei.com/politics/conservatives-wipe-out-labor-in-australian-state-election"
-  },
-  {
    "h": "Democrats to target tax loophole beloved by US tech billionaires",
    "w": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
    "syms": [],
@@ -2655,44 +2697,12 @@
    "url": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance"
   },
   {
-   "h": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-29T11:20:20.667347Z",
-   "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings"
-  },
-  {
-   "h": "Approval of Japan's Takaichi slips to 60% but tops 50% for 14th month",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-29T10:24:13.773424Z",
-   "url": "https://asia.nikkei.com/politics/approval-of-japan-s-takaichi-slips-to-60-but-tops-50-for-14th-month"
-  },
-  {
-   "h": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-29T10:24:13.773424Z",
-   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show"
-  },
-  {
    "h": "« Démocratiser le mécénat, c’est permettre à un commerçant, à un cabinet d’avocats ou à une PME de soutenir un projet culturel qu’aucun ne financerait seul »",
    "w": "La proposition de Jean-Luc Mélenchon, à la tête de La France insoumise, de supprimer les avantages fiscaux attachés au mécénat culturel pénaliserait les associations, selon le consultant en politiques publiques Alexis Gibellini. Il plaide plutôt pour une mutualisation des dons par l’intermédiaire de fondations territoriales.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-11-29T10:00:11Z",
    "url": "https://www.lemonde.fr/idees/article/2026/11/29/democratiser-le-mecenat-c-est-permettre-a-un-commercant-a-un-cabinet-d-avocats-ou-a-une-pme-de-soutenir-un-projet-culturel-qu-aucun-ne-financerait-seul_6816330_3232.html"
-  },
-  {
-   "h": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-   "w": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-11-29T09:49:53Z",
-   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
   },
   {
    "h": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -2781,7 +2791,7 @@
    "h": "Geely aims to more than double UK sales despite trade barrier threat",
    "w": "Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2026-11-29T05:00:18Z",
    "url": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
    "mine": 1
@@ -2970,14 +2980,6 @@
    "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
   },
   {
-   "h": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-   "w": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-11-28T13:46:46Z",
-   "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html"
-  },
-  {
    "h": "The outsider from Cannes shaking up France’s presidential race",
    "w": "Rightwing mayor David Lisnard has surged in polls with punchy attacks on the bloated state and promises of radical spending cuts",
    "syms": [],
@@ -3069,14 +3071,12 @@
    "mine": 1
   },
   {
-   "h": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "w": "",
-   "syms": [
-    "EURUSD"
-   ],
-   "src": "ECB — press releases",
-   "ts": "2026-11-27T14:00:00Z",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
+   "h": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "w": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-11-28T01:12:28Z",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
   }
  ],
  "summary": {
