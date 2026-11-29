@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:17:06.478673Z",
+ "generated_at": "2026-11-29T02:25:37.919893Z",
  "quotes": {
   "NVDA": {
    "p": 150.49,
@@ -154,8 +154,8 @@
    "prev": 50182.9492,
    "chg": 591.9922,
    "pct": 1.18,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^DJI) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^DJI)",
    "ts": "2026-11-27T18:00:00Z",
    "open": 50458.8594,
    "lo": 50398.2891,
@@ -811,17 +811,17 @@
    ]
   },
   "BTC": {
-   "p": 59177.4492,
+   "p": 59276.8008,
    "prev": 59866.3711,
-   "chg": -688.9219,
-   "pct": -1.15,
+   "chg": -589.5703,
+   "pct": -0.98,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-11-29T01:17:06.478673Z",
+   "ts": "2026-11-29T02:25:37.919893Z",
    "open": 59322.4531,
-   "lo": 59141.5977,
-   "hi": 59322.4531,
-   "vol": 13053965312,
+   "lo": 59113.0,
+   "hi": 59327.625,
+   "vol": 12939488256,
    "h": [
     75747.58,
     74584.65,
@@ -844,7 +844,7 @@
     60378.2,
     60494.71,
     59866.37,
-    59177.45
+    59276.8
    ]
   }
  },
@@ -2226,13 +2226,53 @@
  ],
  "news": [
   {
+   "h": "Une cyberattaque contre le College Board expose des données d’utilisateurs",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T01:38:36Z",
+   "url": "https://fr.investing.com/news/economy-news/une-cyberattaque-contre-le-college-board-expose-des-donnees-dutilisateurs-3715017"
+  },
+  {
+   "h": "Un dirigeant de Health In Tech vend des actions pour 10.733$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T01:32:07Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-health-in-tech-vend-des-actions-pour-10733-93CH-3715016"
+  },
+  {
    "h": "China’s green energy trading revolution",
    "w": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
    "syms": [],
-   "src": "myFT — followed topic",
+   "src": "myFT — companies",
    "ts": "2026-11-29T01:16:40Z",
    "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
    "mine": 1
+  },
+  {
+   "h": "Saba Capital achète pour 3.884$ de Gabelli Healthcare & WellnessRx Trust",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T01:16:39Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-achete-pour-3884-de-gabelli-healthcare--wellnessrx-trust-93CH-3715015"
+  },
+  {
+   "h": "Saba Capital vend pour 472.305$ de Pimco Dynamic Income Strategy Fund",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T01:16:33Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-vend-pour-472305-de-pimco-dynamic-income-strategy-fund-93CH-3715014"
+  },
+  {
+   "h": "L’Iran aurait utilisé Starlink de SpaceX contre des forces américaines",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-11-29T00:58:28Z",
+   "url": "https://fr.investing.com/news/economy-news/liran-aurait-utilise-starlink-de-spacex-contre-des-forces-americaines-3715013"
   },
   {
    "h": "Un gestionnaire d’Angel Oak achète des actions du trust pour 12.530$",
@@ -2284,28 +2324,12 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-diridex-corporation-achete-des-actions-pour-1530-93CH-3715005"
   },
   {
-   "h": "Un directeur de Muncy Columbia Financial achète des actions pour 2.312$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T23:16:48Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-muncy-columbia-financial-achete-des-actions-pour-2312-93CH-3715004"
-  },
-  {
    "h": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
    "w": "Les prix des denrées ont déjà progressé de 1,3 % sur un an en novembre, selon les données publiées vendredi par l’Insee. Cette augmentation s’explique notamment par la forte hausse des étiquettes sur les produits frais, qui ont bondi de 9,4 % par rapport à novembre 2025.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-11-28T22:52:29Z",
    "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html"
-  },
-  {
-   "h": "Le PDG de Beeline Holdings Inc achète 152.318$ d’actions ordinaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T22:47:15Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-beeline-holdings-inc-achete-152318-dactions-ordinaires-93CH-3715003"
   },
   {
    "h": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
@@ -2343,28 +2367,36 @@
    "mine": 1
   },
   {
-   "h": "Le directeur financier de Donegal Group A Inc vend des actions de classe A pour 403.746$",
+   "h": "A school for North Korean defector children tests South Korean tolerance",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T21:16:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-donegal-group-a-inc-vend-des-actions-de-classe-a-pour-403746-93CH-3715001"
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T20:25:37.919893Z",
+   "url": "https://asia.nikkei.com/business/education/a-school-for-north-korean-defector-children-tests-south-korean-tolerance"
   },
   {
-   "h": "Le parti au pouvoir à Taïwan progresse aux élections locales surveillées par la Chine",
+   "h": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T21:02:40Z",
-   "url": "https://fr.investing.com/news/stock-market-news/le-parti-au-pouvoir-a-taiwan-progresse-aux-elections-locales-surveillees-par-la-chine-93CH-3715000"
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T20:25:37.919893Z",
+   "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings"
   },
   {
-   "h": "Le PDG de Donegal Group A Inc vend des actions ordinaires pour 461.424$",
+   "h": "Japan looks to space for security with defense force update",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-11-28T21:01:56Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-donegal-group-a-inc-vend-des-actions-ordinaires-pour-461424-93CH-3714998"
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T20:25:37.919893Z",
+   "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-looks-to-space-for-security-with-defense-force-update"
+  },
+  {
+   "h": "Japan's recruitment of foreign truck drivers at just 4% of goal",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-11-28T20:25:37.919893Z",
+   "url": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-recruitment-of-foreign-truck-drivers-at-just-4-of-goal"
   },
   {
    "h": "Who benefits most from Singapore's Saudi oil deal?",
@@ -2383,14 +2415,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-11-28T19:17:06.478673Z",
    "url": "https://asia.nikkei.com/business/retail/japan-s-workman-to-open-30-taiwan-stores-by-2030-in-overseas-first"
-  },
-  {
-   "h": "Linear thinking: Can Japan's fastest train speed up inland economies?",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T19:17:06.478673Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies"
   },
   {
    "h": "Police target Le Pen aide in probe over judicial leaks",
@@ -2475,14 +2499,6 @@
    "url": "https://asia.nikkei.com/politics/australian-state-election-provides-dry-run-for-federal-contest"
   },
   {
-   "h": "Hitachi shares stagnate as investors seek fresher growth story",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T17:16:33.315685Z",
-   "url": "https://asia.nikkei.com/business/markets/equities/hitachi-shares-stagnate-as-investors-seek-fresher-growth-story"
-  },
-  {
    "h": "The Russian billionaire with a secret stake in Tether",
    "w": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
    "syms": [
@@ -2492,22 +2508,6 @@
    "ts": "2026-11-28T17:00:05Z",
    "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T16:21:10.091280Z",
-   "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city"
-  },
-  {
-   "h": "Tokyo leads world in office rent, price growth as employers vie for prime space",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-11-28T16:21:10.091280Z",
-   "url": "https://asia.nikkei.com/business/markets/property/tokyo-leads-world-in-office-rent-price-growth-as-employers-vie-for-prime-space"
   },
   {
    "h": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
@@ -2958,7 +2958,7 @@
    "h": "The Chinese car champion turning to police and nurse robots",
    "w": "Jaecoo owner Chery tries to make up lost ground after coming late to EV revolution",
    "syms": [],
-   "src": "myFT — companies",
+   "src": "myFT — technology",
    "ts": "2026-11-28T01:00:07Z",
    "url": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1",
    "mine": 1
