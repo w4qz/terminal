@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:29:59.026703Z",
+ "generated_at": "2026-12-05T23:26:46.221038Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -222,8 +222,8 @@
    "prev": 18.46,
    "chg": 3.21,
    "pct": 17.39,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^VIX)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^VIX) — last update failed",
    "ts": "2026-12-04T21:15:00Z",
    "open": 21.49,
    "lo": 18.98,
@@ -629,11 +629,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-04T22:30:00Z",
-   "open": 1.2965,
-   "lo": 1.292,
-   "hi": 1.3008,
+   "open": 1.2988,
+   "lo": 1.2988,
+   "hi": 1.2988,
    "h": [
-    1.347709,
     1.345605,
     1.336041,
     1.344176,
@@ -654,7 +653,8 @@
     1.304121,
     1.301524,
     1.301727,
-    1.29658
+    1.29658,
+    1.298769
    ]
   },
   "DXY": {
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 44337.75,
+   "p": 42702.5117,
    "prev": 45358.2891,
-   "chg": -1020.5391,
-   "pct": -2.25,
+   "chg": -2655.7773,
+   "pct": -5.86,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-05T17:29:59.026703Z",
+   "ts": "2026-12-05T23:26:46.221038Z",
    "open": 45419.4102,
    "lo": 41185.4102,
    "hi": 45419.4102,
-   "vol": 113404764160,
+   "vol": 88505843712,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +834,7 @@
     58867.99,
     52760.89,
     45358.29,
-    44337.75
+    42702.51
    ]
   }
  },
@@ -2208,28 +2208,234 @@
  ],
  "news": [
   {
-   "h": "Un dirigeant de DarkHorse Technologies cède des actions pour 6.545$",
+   "h": "Le directeur juridique de Cerus vend des actions pour 63.315$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T17:16:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-darkhorse-technologies-cede-des-actions-pour-6545-93CH-3724716"
+   "ts": "2026-12-05T23:01:32Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-de-cerus-vend-des-actions-pour-63315-93CH-3724773"
   },
   {
-   "h": "Un dirigeant de PC Connection vend des actions pour 320.000$",
+   "h": "Un dirigeant de Vaxcyte cède des actions pour 112.835$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T17:16:25Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-pc-connection-vend-des-actions-pour-320000-93CH-3724715"
+   "ts": "2026-12-05T22:47:08Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-vaxcyte-cede-des-actions-pour-112835-93CH-3724772"
   },
   {
-   "h": "Le PDG de Quest Diagnostics cède des actions pour 2,65 millions $",
+   "h": "Le directeur des opérations d’AIRO Group vend des actions pour couvrir ses impôts",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T17:16:22Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-quest-diagnostics-cede-des-actions-pour-265-millions--93CH-3724714"
+   "ts": "2026-12-05T22:31:46Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-dairo-group-vend-des-actions-pour-couvrir-ses-impots-93CH-3724771"
+  },
+  {
+   "h": "Un dirigeant de Teladoc Health cède des actions pour 2.118$ afin de couvrir ses impôts",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T22:17:16Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-teladoc-health-cede-des-actions-pour-2118-afin-de-couvrir-ses-impots-93CH-3724770"
+  },
+  {
+   "h": "Un dirigeant de Teladoc Health cède des actions pour 57.023$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T22:16:46Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-teladoc-health-cede-des-actions-pour-57023-93CH-3724769"
+  },
+  {
+   "h": "Le PDG de Teladoc Health vend des actions d’une valeur de 142.037$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T22:02:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-teladoc-health-vend-des-actions-dune-valeur-de-142037-93CH-3724768"
+  },
+  {
+   "h": "Un dirigeant de Teladoc Health cède des actions pour environ 140.000$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T22:02:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-teladoc-health-cede-des-actions-pour-environ-140000-93CH-3724767"
+  },
+  {
+   "h": "Le directeur financier d’Oklo vend des actions ordinaires pour 370.189$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T22:02:02Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-doklo-vend-des-actions-ordinaires-pour-370189-93CH-3724766"
+  },
+  {
+   "h": "Le PDG de Karat Packaging achète pour 1,14 M$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T22:01:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-karat-packaging-achete-pour-114-m-dactions-93CH-3724765"
+  },
+  {
+   "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "w": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-05T22:00:00Z",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Un dirigeant de Teladoc Health vend des actions pour 117.810$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T21:47:01Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-teladoc-health-vend-des-actions-pour-117810-93CH-3724764"
+  },
+  {
+   "h": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+   "w": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T21:33:46Z",
+   "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+  },
+  {
+   "h": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+   "w": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-05T21:31:08Z",
+   "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "US military executes Fort Hood murderer by firing squad",
+   "w": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-05T21:07:45Z",
+   "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Mercedes workers agree longer hours to avoid closure of German plants",
+   "w": "Carmaker will invest €7bn in its vehicle assembly and component facilities",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-05T20:00:16Z",
+   "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "w": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-05T20:00:00Z",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
+  },
+  {
+   "h": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+   "w": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+   "syms": [
+    "BTC"
+   ],
+   "src": "myFT — companies",
+   "ts": "2026-12-05T19:33:59Z",
+   "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "w": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-05T19:00:00Z",
+   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+   "w": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-05T18:30:10Z",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html"
+  },
+  {
+   "h": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
+   "w": "Dans un livre-enquête saisissant, la grande reporter à « L’Express » met au jour la guerre larvée à laquelle se livrent les cinq enfants de Bernard Arnault pour prendre sa succession à la tête du géant du luxe LVMH.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-05T18:00:11Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html"
+  },
+  {
+   "h": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "w": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-05T18:00:00Z",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Warren Buffett buried in 'small ceremony,' according to the AP",
+   "w": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T17:47:58Z",
+   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
+  },
+  {
+   "h": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T17:26:46.221038Z",
+   "url": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders"
+  },
+  {
+   "h": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T17:26:46.221038Z",
+   "url": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi"
+  },
+  {
+   "h": "Japanese sake brewer Dassai targets US heartland with production boost",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T17:26:46.221038Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost"
+  },
+  {
+   "h": "Japan's Watami bets on Subway expansion in pivot away from pubs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T17:26:46.221038Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japan-s-watami-bets-on-subway-expansion-in-pivot-away-from-pubs"
+  },
+  {
+   "h": "China AI companies scramble for domestic chips as US clamps down",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T17:26:46.221038Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
+  },
+  {
+   "h": "Ask the chatbot: How AI is taking over China's education",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T17:26:46.221038Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education"
   },
   {
    "h": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
@@ -2240,30 +2446,6 @@
    "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html"
   },
   {
-   "h": "Un actionnaire majeur d’Ibotta vend près de 20 millions $ d’actions de classe A",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:01:57Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-dibotta-vend-pres-de-20-millions--dactions-de-classe-a-93CH-3724713"
-  },
-  {
-   "h": "Un dirigeant d’Independent Bank achète des actions pour 33.928$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:01:45Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dindependent-bank-achete-des-actions-pour-33928-93CH-3724712"
-  },
-  {
-   "h": "Une directrice de Doximity cède des actions pour 57.800$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:01:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-de-doximity-cede-des-actions-pour-57800-93CH-3724711"
-  },
-  {
    "h": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
    "w": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
    "syms": [],
@@ -2272,44 +2454,12 @@
    "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
   },
   {
-   "h": "Un directeur d’Astera Labs cède des actions pour 41,5 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T16:48:02Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-dastera-labs-cede-des-actions-pour-415-millions--93CH-3724710"
-  },
-  {
-   "h": "Un dirigeant de United Therapeutics cède des actions pour 4,57M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T16:47:27Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-united-therapeutics-cede-des-actions-pour-457m-93CH-3724709"
-  },
-  {
-   "h": "Le directeur informatique de Bandwidth vend des actions pour 162.120$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T16:32:13Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-informatique-de-bandwidth-vend-des-actions-pour-162120-93CH-3724708"
-  },
-  {
    "h": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
    "w": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-05T16:30:00Z",
    "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Un administrateur de Joby Aviation vend des actions pour 249.375$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T16:16:46Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-joby-aviation-vend-des-actions-pour-249375-93CH-3724707"
   },
   {
    "h": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
@@ -2363,24 +2513,6 @@
    "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html"
   },
   {
-   "h": "AI notetakers are spreading at work. The legal risks are growing",
-   "w": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T14:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
-  },
-  {
-   "h": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-   "w": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T13:52:30Z",
-   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
-  },
-  {
    "h": "Bitcoin plunges below $42,000 on fears AI could crack its security",
    "w": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
    "syms": [
@@ -2390,14 +2522,6 @@
    "ts": "2026-12-05T13:51:56Z",
    "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Warren Buffett buried in 'small ceremony,' according to the AP",
-   "w": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T13:40:53Z",
-   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
   },
   {
    "h": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
@@ -2432,38 +2556,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-05T13:24:00Z",
    "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-   "w": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T13:16:00Z",
-   "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-   "w": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T13:16:00Z",
-   "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories"
-  },
-  {
-   "h": "How to invest your retirement account like Warren Buffett",
-   "w": "These three principles don’t have much to do with stock picking or market timing.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T13:14:00Z",
-   "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Why has the stock market’s most famous predictor failed?",
-   "w": "The market might not be as overvalued as we thought, but it’s not all good news",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T13:14:00Z",
-   "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories"
   },
   {
    "h": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
@@ -2549,32 +2641,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-05T11:29:59.026703Z",
    "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
-  },
-  {
-   "h": "Osaka Expo failed to save records on building cost hikes: audit",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T11:29:59.026703Z",
-   "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit"
-  },
-  {
-   "h": "Sharp's once-famed LCD plant to fetch unexpectedly high price from Renesas",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T11:29:59.026703Z",
-   "url": "https://asia.nikkei.com/business/business-deals/sharp-s-once-famed-lcd-plant-to-fetch-unexpectedly-high-price-from-renesas"
-  },
-  {
-   "h": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T11:29:59.026703Z",
-   "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall"
   },
   {
    "h": "US gun sales surge after Democratic sweep of midterm elections",
@@ -2703,21 +2769,21 @@
    "mine": 1
   },
   {
-   "h": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
-   "w": "Zameer Choudrey has been a board member of United Bank Limited, Pakistan’s largest bank by assets, since 2002",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-05T05:01:06Z",
-   "url": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "Global pension plans shift away from US assets",
    "w": "Trump administration policies and market concentration risks push investors towards Europe and emerging markets",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-05T05:01:06Z",
    "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
+   "w": "Zameer Choudrey has been a board member of United Bank Limited, Pakistan’s largest bank by assets, since 2002",
+   "syms": [],
+   "src": "myFT — world uk",
+   "ts": "2026-12-05T05:01:06Z",
+   "url": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1",
    "mine": 1
   },
   {
@@ -2751,7 +2817,7 @@
    "h": "Warren Buffett and the triumph of the casino",
    "w": "Value still matters in an era of frothy technology stocks and social media hype",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-05T05:00:56Z",
    "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
    "mine": 1
@@ -2895,6 +2961,14 @@
    "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
   },
   {
+   "h": "The Path: A mother's fight to treat Angelman Syndrome",
+   "w": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T00:25:32Z",
+   "url": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html"
+  },
+  {
    "h": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
    "w": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
    "syms": [
@@ -2980,50 +3054,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "US Supreme Court allows firing squad execution of former soldier",
-   "w": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-04T20:47:13Z",
-   "url": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
-   "w": "Brazilian president’s policy shift escalates fight with Argentina over the South American customs bloc’s future",
-   "syms": [],
-   "src": "myFT — economy",
-   "ts": "2026-12-04T20:16:00Z",
-   "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "State pension and child maintenance sites back online after cyber-attack",
    "w": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2026-12-04T19:29:18Z",
    "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Kazakh billionaire charged with $4bn fraud by SEC",
-   "w": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-   "syms": [
-    "SPX"
-   ],
-   "src": "myFT — financials",
-   "ts": "2026-12-04T19:22:10Z",
-   "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Burnham close to hiring new AI adviser after months-long vacancy",
-   "w": "Prime minister urged to treat rapid advances in technology as a crisis comparable to Covid pandemic",
-   "syms": [],
-   "src": "myFT — technology",
-   "ts": "2026-12-04T19:03:23Z",
-   "url": "https://www.ft.com/content/1f069bc4-fa61-4723-ad73-7ef96590fd1c?syn-25a6b1a6=1",
-   "mine": 1
   },
   {
    "h": "Flower power: How to see Chiang Mai in full bloom",
@@ -3040,54 +3076,12 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-04T18:47:44.702656Z",
    "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen"
-  },
-  {
-   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T18:47:44.702656Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
-  },
-  {
-   "h": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T18:47:44.702656Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
-  },
-  {
-   "h": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T18:47:44.702656Z",
-   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end"
-  },
-  {
-   "h": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
-   "w": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-04T18:30:06Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html"
-  },
-  {
-   "h": "Mettre à bas le « clientélisme » français et augmenter les salaires de 10 % : le big bang de l’économiste David Spector dans « Le Choc libéral-égalitaire »",
-   "w": "Dans son nouvel essai, le professeur d’économie avance un plan explosif, qui entend tout autant simplifier le cadre administratif que redistribuer la richesse. Il propose notamment de taxer le sol pour apporter de nouvelles recettes à l’Etat.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-04T18:00:13Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/04/mettre-a-bas-le-clientelisme-francais-et-augmenter-les-salaires-de-10-le-big-bang-de-l-economiste-david-spector-dans-le-choc-liberal-egalitaire_6818291_3232.html"
   }
  ],
  "summary": {
-  "text": "Global equity markets rallied broadly, led by Chinese shares as the Shanghai Composite rose 3.73%, while the Nasdaq gained 2.61% and the S&P 500 added 1.6%. Market volatility subsided significantly, with the VIX dropping 11.16% to 23.81. Geopolitical developments drew attention following Taiwan local elections, where a China-friendly candidate held Taipei while the ruling party advanced elsewhere.\n\nIn currencies, the dollar index firmed 0.33% to 104.014, as EUR/USD slipped 0.29% to 1.0939 and USD/JPY rose 0.19% to 159.515. Commodities saw contrasting moves: gold surged 3.93% to 3,674.7, whereas Brent crude tumbled 4.77% to 90.1 and WTI fell 1.03% to 82.82. Bitcoin eased 1.15% to 59,177.4492.\n\nLooking ahead, focus turns to Israeli coalition talks following Netanyahu's offer to Eisenkot, European inflation risks after French Commerce Minister Serge Papin called food price hikes inevitable, and implications of Singapore's Saudi oil deal.",
+  "text": "Global equities retreated led by heavy tech losses, with the Nasdaq falling 2.59%, the S&P 500 down 1.47%, and Nvidia dropping 7.81% following Jensen Huang's Senate performance. Volatility jumped as the VIX surged 17.39% to 21.67. Asian indices fell, led by the Nikkei 225 down 2.70%, while European markets were mixed with the DAX rising 0.40%.\n\nThe US Dollar Index slipped 0.09% to 104.945, as EUR/USD fell 0.13% to 1.083 and USD/JPY edged up to 160.706. In commodities, gold gained 0.33% to 3783.3, while Brent crude dropped 1.41% to 91.63 and WTI shed 1.43% to 83.15. Bitcoin fell 5.86% to 42702.5117.\n\nLooking ahead, monitor artificial intelligence infrastructure as OpenAI and Anthropic overhaul encryption systems, as well as corporate insider transactions following executive share sales at companies including Teladoc Health and Oklo.",
   "model": "gemini-flash-latest",
   "lang": "en",
-  "ts": "2026-11-29T01:17:06.478673Z"
+  "ts": "2026-12-05T23:26:46.221038Z"
  }
 }
