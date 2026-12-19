@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:44:43.460787Z",
+ "generated_at": "2026-12-19T18:55:27.559169Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -554,8 +554,8 @@
    "prev": 1.0672,
    "chg": -0.0,
    "pct": -0.0,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (EURUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (EURUSD=X) — last update failed",
    "ts": "2026-12-18T22:30:00Z",
    "open": 1.0669,
    "lo": 1.0669,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47334.6211,
+   "p": 46863.1094,
    "prev": 45702.8281,
-   "chg": 1631.793,
-   "pct": 3.57,
+   "chg": 1160.2812,
+   "pct": 2.54,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T14:44:43.460787Z",
+   "ts": "2026-12-19T18:55:27.559169Z",
    "open": 45702.7305,
    "lo": 45702.7305,
-   "hi": 47369.9883,
-   "vol": 24859785216,
+   "hi": 47388.9883,
+   "vol": 20987066368,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    47334.62
+    46863.11
    ]
   }
  },
@@ -1639,10 +1639,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 798311514112,
-   "pe": 34.7573,
-   "fpe": 24.9825,
-   "eps": 12.32,
-   "feps": 17.1404,
+   "pe": 34.3944,
+   "fpe": 24.9676,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -2211,6 +2211,144 @@
  ],
  "news": [
   {
+   "h": "Le renseignement américain lie la GRU russe aux explosions meurtrières en Serbie",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T18:44:46Z",
+   "url": "https://fr.investing.com/news/economy-news/le-renseignement-americain-lie-la-gru-russe-aux-explosions-meurtrieres-en-serbie-3742189"
+  },
+  {
+   "h": "L’Iran signale deux nouveaux pétroliers touchés dans le détroit d’Ormuz",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T18:25:04Z",
+   "url": "https://fr.investing.com/news/economy-news/liran-signale-deux-nouveaux-petroliers-touches-dans-le-detroit-dormuz-3742188"
+  },
+  {
+   "h": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "w": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+   "syms": [
+    "SPX"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-19T18:19:58Z",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+  },
+  {
+   "h": "Pourquoi BCA prédit la fin du marché haussier des actifs réels",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T17:21:20Z",
+   "url": "https://fr.investing.com/news/economy-news/pourquoi-bca-predit-la-fin-du-marche-haussier-des-actifs-reels-3742185"
+  },
+  {
+   "h": "Un dirigeant de Westinghouse Air Brake cède des actions pour 1,67 million $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T16:31:40Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-westinghouse-air-brake-cede-des-actions-pour-167-million--93CH-3742184"
+  },
+  {
+   "h": "Un dirigeant de Viavi Solutions cède des actions pour 104.061$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T16:16:59Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-viavi-solutions-cede-des-actions-pour-104061-93CH-3742183"
+  },
+  {
+   "h": "Andy Burnham veut remplacer la Chambre des lords par un sénat",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T16:10:24Z",
+   "url": "https://fr.investing.com/news/economy-news/andy-burnham-veut-remplacer-la-chambre-des-lords-par-un-senat-3742181"
+  },
+  {
+   "h": "L’Iraq approuve des accords préliminaires avec Chevron et Exxon sur des champs pétroliers",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T16:02:42Z",
+   "url": "https://fr.investing.com/news/stock-market-news/liraq-approuve-des-accords-preliminaires-avec-chevron-et-exxon-sur-des-champs-petroliers-3742179"
+  },
+  {
+   "h": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
+   "w": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grandes banques du pays, au motif qu’en posséder un dans son domicile porte chance et profite aux finances des foyers.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T16:00:16Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html"
+  },
+  {
+   "h": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+   "w": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-19T15:30:01Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html"
+  },
+  {
+   "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "w": "“He’s promised to pay me back in full by the end of March.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T15:30:00Z",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+   "w": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T15:13:00Z",
+   "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories"
+  },
+  {
+   "h": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "w": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T15:00:00Z",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
+  },
+  {
+   "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "w": "“I cannot get my head around spending.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T15:00:00Z",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+   "w": "How to prepare your kids for those pervasive consumer installment loans.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T15:00:00Z",
+   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories"
+  },
+  {
+   "h": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "w": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-19T14:59:19Z",
+   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+  },
+  {
+   "h": "Un incendie se déclare dans une usine Safran en zone industrielle à risque",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T14:54:00Z",
+   "url": "https://fr.investing.com/news/stock-market-news/un-incendie-se-declare-dans-une-usine-safran-en-zone-industrielle-a-risque-3742175"
+  },
+  {
    "h": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
    "w": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
    "syms": [],
@@ -2288,22 +2426,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-coo-de-crescent-biopharma-cede-des-actions-pour-106053-93CH-3742171"
   },
   {
-   "h": "Le PDG de Crescent Biopharma vend des actions pour 219.207$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T13:17:12Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-crescent-biopharma-vend-des-actions-pour-219207-93CH-3742170"
-  },
-  {
-   "h": "Un directeur de Travel & Leisure vend des actions pour 107.401$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T13:16:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-travel--leisure-vend-des-actions-pour-107401-93CH-3742169"
-  },
-  {
    "h": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "w": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
    "syms": [],
@@ -2344,12 +2466,36 @@
    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
   },
   {
-   "h": "Le PDG de L.B. Foster cède des actions pour 187.828$",
+   "h": "Japanese companies issue record $160bn in foreign-currency bonds",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T12:47:05Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-lb-foster-cede-des-actions-pour-187828-93CH-3742168"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T12:55:27.559169Z",
+   "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
+  },
+  {
+   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T12:55:27.559169Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
+  },
+  {
+   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T12:55:27.559169Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
+  },
+  {
+   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T12:55:27.559169Z",
+   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
   },
   {
    "h": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
@@ -2358,30 +2504,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T12:39:27Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html"
-  },
-  {
-   "h": "Perspectives 2027 : pourquoi la résilience économique pourrait surprendre les investisseurs",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T12:34:55Z",
-   "url": "https://fr.investing.com/news/economy-news/perspectives-2027--pourquoi-la-resilience-economique-pourrait-surprendre-les-investisseurs-3742166"
-  },
-  {
-   "h": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
-   "w": "These overlooked companies may emerge as winners from Washington’s political shakeup",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-19T12:30:00Z",
-   "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Le co-PDG de Clean Harbors vend des actions pour 245.748$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T12:02:10Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-copdg-de-clean-harbors-vend-des-actions-pour-245748-93CH-3742165"
   },
   {
    "h": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
@@ -2402,14 +2524,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
   },
   {
-   "h": "Bouygues, Free et Orange signent un accord pour racheter SFR pour 20,35 milliards €",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T11:39:33Z",
-   "url": "https://fr.investing.com/news/stock-market-news/bouygues-free-et-orange-signent-un-accord-pour-racheter-sfr-pour-2035-milliards--3742163"
-  },
-  {
    "h": "China pulls first screenings of ‘Dune: Part Three’",
    "w": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
    "syms": [],
@@ -2425,22 +2539,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T11:30:10Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html"
-  },
-  {
-   "h": "Hansa Biopharma obtient la validation de l’EMA pour une autorisation complète d’Idefirix",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T11:21:50Z",
-   "url": "https://fr.investing.com/news/stock-market-news/hansa-biopharma-obtient-la-validation-de-lema-pour-une-autorisation-complete-didefirix-93CH-3742162"
-  },
-  {
-   "h": "Un dirigeant d’Orange County Bancorp cède des actions pour 81.600$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T11:16:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dorange-county-bancorp-cede-des-actions-pour-81600-93CH-3742161"
   },
   {
    "h": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
@@ -2459,14 +2557,6 @@
    "ts": "2026-12-19T10:30:00Z",
    "url": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "w": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T09:46:52Z",
-   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
   },
   {
    "h": "Germany’s Diehl family enters race for TK Elevator business",
@@ -2590,14 +2680,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T05:00:43Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html"
-  },
-  {
-   "h": "Le régime matrimonial est-il vraiment pour la vie ?",
-   "w": "Le régime permet au couple de fixer un cadre qui peut évoluer à chaque étape importante de la vie, explique Thomas Prud’Homoz, notaire associé chez KL Conseil.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T05:00:43Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html"
   },
   {
    "h": "The BBC’s real problem is with the public",
@@ -2802,22 +2884,6 @@
    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
   },
   {
-   "h": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T02:42:12.210580Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
-  },
-  {
-   "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "w": "“I cannot get my head around spending.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-19T00:15:00Z",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-  },
-  {
    "h": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
    "w": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
    "syms": [
@@ -2827,14 +2893,6 @@
    "ts": "2026-12-18T23:46:30Z",
    "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "w": "“He’s promised to pay me back in full by the end of March.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T23:45:00Z",
-   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
   },
   {
    "h": "Jim Cramer’s guide to investing: two lessons every investor should learn",
@@ -2847,14 +2905,6 @@
    "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
   },
   {
-   "h": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-   "w": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T23:12:00Z",
-   "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
-  },
-  {
    "h": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
    "w": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
    "syms": [],
@@ -2862,14 +2912,6 @@
    "ts": "2026-12-18T22:58:07Z",
    "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "w": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T22:43:03Z",
-   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
   },
   {
    "h": "Cambridge university chancellor investigated over sexual misconduct allegations",
@@ -2889,22 +2931,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-18T22:13:40Z",
    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-  },
-  {
-   "h": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "w": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T22:01:00Z",
-   "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "w": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T21:26:06Z",
-   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
   },
   {
    "h": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
@@ -2956,14 +2982,6 @@
    "ts": "2026-12-18T20:44:52Z",
    "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Myanmar's mushrooming private schools face tighter regulations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:44:23.326517Z",
-   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
   },
   {
    "h": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
@@ -3020,22 +3038,6 @@
    "mine": 1
   },
   {
-   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T17:43:42.615180Z",
-   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
-  },
-  {
-   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T17:43:42.615180Z",
-   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
-  },
-  {
    "h": "We have never seen this many cyber-attacks. This is why they're happening",
    "w": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "syms": [],
@@ -3071,9 +3073,9 @@
   }
  ],
  "summary": {
-  "text": "Global equities advanced, led by US markets where the NDX gained 4.39% and the SPX rose 3.19%, lifted by Nvidia surging 11.75%. European shares rebounded from three-week lows, with the CAC up 0.17% and the DAX up 0.28%, supported by gains in Nexans and Euroapi, while the Grand Theft Auto VI release boosted UK retail sales.\n\nIn currencies, the dollar index was flat at 106.063, while EURUSD rose 0.48% to 1.0723 and USDJPY fell 0.48% to 161.358. Commodities weakened across the board as Brent dropped 2.90% to 87.06, WTI fell 1.47% to 80.31, and gold declined 1.26% to 3687.40. Bitcoin dipped 0.10% to 44729.63.\n\nLooking ahead, watch whether US tech stocks slide following their one-day surge and monitor German semiconductor pressure after Micron. Investors also question if the ECB has concluded rate hikes, with Deutsche Bank seeing a higher threshold for March.",
+  "text": "Global equities rallied as volatility subsided, with the VIX falling 14.67% to 17.39. Wall Street rebounded as the S&P 500 rose 1.46% to 7301.3301 and the Nasdaq added 1.53% to 27826.7598, supported by Nvidia advancing 2.5% to 141.22. European markets shared the momentum, with the DAX up 1.15% to 25464.8809, despite Middle East tensions following reports from Iran that two tankers were hit in the Strait of Hormuz.\n\nThe dollar index increased 0.37% to 106.441, while EUR/USD was flat at 1.0671 and USD/JPY declined 0.23% to 161.779. Commodities retreated, with Brent falling 2.07% to 87.8, WTI declining 1.01% to 80.69, and gold sliding 1.52% to 3677.8999. Bitcoin advanced 2.54% to 46863.1094.\n\nInvestors are watching energy developments after Iraq approved preliminary deals with Chevron and Exxon, alongside BCA forecasting an end to the real-asset bull market. Discussions around US Secure 3.0 retirement legislation and the impact of a fire at a Safran industrial facility also remain relevant.",
   "model": "gemini-flash-latest",
   "lang": "en",
-  "ts": "2026-12-18T08:53:57.686896Z"
+  "ts": "2026-12-19T18:55:27.559169Z"
  }
 }
