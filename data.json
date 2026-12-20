@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:58:15.026508Z",
+ "generated_at": "2026-12-20T00:46:05.158040Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -258,8 +258,8 @@
    "prev": 59765.9609,
    "chg": 716.3906,
    "pct": 1.2,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^N225)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^N225) — last update failed",
    "ts": "2026-12-18T06:30:00Z",
    "open": 60168.1289,
    "lo": 60168.1289,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47190.0898,
+   "p": 46985.6719,
    "prev": 45702.8281,
-   "chg": 1487.2617,
-   "pct": 3.25,
+   "chg": 1282.8438,
+   "pct": 2.81,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T21:58:15.026508Z",
-   "open": 45702.7305,
-   "lo": 45702.7305,
-   "hi": 47388.9883,
-   "vol": 19798951936,
+   "ts": "2026-12-20T00:46:05.158040Z",
+   "open": 47038.0664,
+   "lo": 46840.8711,
+   "hi": 47038.0664,
+   "vol": 17561157632,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    47190.09
+    46986.27
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.681,
+   "fpe": 18.6624,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1105,9 +1105,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 56.1566,
+   "fpe": 52.8403,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1227,9 +1227,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1554738315264,
-   "fpe": 181.6775,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.5824,
+   "eps": 0.95,
+   "feps": 2.1543,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1257,7 +1257,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.0333
+   "pe_ns": 414.0316
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1514,10 +1514,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 46.3042,
-   "fpe": 37.7416,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.1232,
+   "fpe": 37.7226,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1549,7 +1549,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1600,9 +1600,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.0715,
+   "fpe": 29.1285,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1639,10 +1639,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 798311514112,
-   "pe": 34.7573,
-   "fpe": 24.9939,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 34.3944,
+   "fpe": 24.9676,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1824,7 +1824,7 @@
    "beta": 0.752,
    "div": 4.0,
    "divYield": 0.611,
-   "target": 733.8337,
+   "target": 734.7838,
    "targetHi": 800.0,
    "targetLo": 570.0,
    "rating": "Strong buy",
@@ -1859,9 +1859,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5775,
+   "fpe": 17.5838,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1901,9 +1901,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.3406,
+   "fpe": 12.1579,
    "eps": 13.62,
-   "feps": 16.2529,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1944,9 +1944,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 461976829952,
-   "pe": 46.5156,
+   "pe": 47.4918,
    "fpe": 41.534,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1979,7 +1979,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1988,10 +1988,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 134.3816,
-   "fpe": 79.5978,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 137.0873,
+   "fpe": 80.2625,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2115,7 +2115,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11268471808,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2158,13 +2158,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.8623,
-   "shares": 572600000,
-   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2216,44 +2211,125 @@
  ],
  "news": [
   {
-   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "w": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "h": "La tempête parfaite de la Technologie n’est pas terminée : Yorkville mise sur l’IA",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:55:00Z",
+   "url": "https://fr.investing.com/news/stock-market-news/la-tempete-parfaite-de-la-tech-nest-pas-terminee--yorkville-mise-sur-lia-3742215"
+  },
+  {
+   "h": "Un dirigeant de Sezzle cède des actions pour 88.635$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:46:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-sezzle-cede-des-actions-pour-88635-93CH-3742214"
+  },
+  {
+   "h": "Un dirigeant de Beta Bionics cède des actions pour 7.015$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:32:08Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-beta-bionics-cede-des-actions-pour-7015-93CH-3742213"
+  },
+  {
+   "h": "Le directeur financier de TFS Financial vend des actions pour 115.218$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:32:03Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-tfs-financial-vend-des-actions-pour-115218-93CH-3742212"
+  },
+  {
+   "h": "Un dirigeant de Beta Bionics cède des actions pour 619.639$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:16:43Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-beta-bionics-cede-des-actions-pour-619639-93CH-3742211"
+  },
+  {
+   "h": "Un administrateur d’Arcutis Biotherapeutics cède des actions pour 152.241$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:02:28Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-darcutis-biotherapeutics-cede-des-actions-pour-152241-93CH-3742210"
+  },
+  {
+   "h": "Le PDG d’Expro achète pour 257.625$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:02:05Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dexpro-achete-pour-257625-dactions-93CH-3742209"
+  },
+  {
+   "h": "Le PDG de BJ’s Wholesale Club cède des actions pour 771.644$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:01:55Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-bjs-wholesale-club-cede-des-actions-pour-771644-93CH-3742208"
+  },
+  {
+   "h": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "w": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
    "syms": [],
    "src": "MarketWatch",
-   "ts": "2026-12-19T21:30:00Z",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+   "ts": "2026-12-19T23:00:00Z",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
   },
   {
-   "h": "Trump annonce la publication de documents sensibles dans les prochaines semaines",
+   "h": "Un dirigeant de Beta Bionics cède des actions pour 12.028$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T21:28:24Z",
-   "url": "https://fr.investing.com/news/economy-news/trump-annonce-la-publication-de-documents-sensibles-dans-les-prochaines-semaines-3742197"
+   "ts": "2026-12-19T22:47:09Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-beta-bionics-cede-des-actions-pour-12028-93CH-3742205"
   },
   {
-   "h": "Le PDG de Clean Energy Fuels achète pour 56.977$ d’actions ordinaires",
+   "h": "Le PDG de Wyndham Hotels vend des actions pour 1,44 million $",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T21:02:10Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-clean-energy-fuels-achete-pour-56977-dactions-ordinaires-93CH-3742195"
+   "ts": "2026-12-19T22:46:58Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-wyndham-hotels-vend-des-actions-pour-144-million--93CH-3742204"
   },
   {
-   "h": "Melania Trump répond à Massie sur les fichiers Epstein et exige des preuves",
-   "w": "",
+   "h": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+   "w": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T20:33:07Z",
-   "url": "https://fr.investing.com/news/economy-news/melania-trump-repond-a-massie-sur-les-fichiers-epstein-et-exige-des-preuves-3742192"
+   "src": "myFT — world",
+   "ts": "2026-12-19T22:08:57Z",
+   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+   "mine": 1
   },
   {
    "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "w": "“He’s promised to pay me back in full by the end of March.”",
    "syms": [],
    "src": "MarketWatch",
-   "ts": "2026-12-19T20:30:00Z",
+   "ts": "2026-12-19T22:00:00Z",
    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+  },
+  {
+   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T22:00:00Z",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+  },
+  {
+   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "w": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T21:30:00Z",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2272,14 +2348,6 @@
    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
   },
   {
-   "h": "Vietjet reçoit 14 nouveaux avions, dont ses premiers A330neo",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T19:47:32Z",
-   "url": "https://fr.investing.com/news/stock-market-news/vietjet-recoit-14-nouveaux-avions-dont-ses-premiers-a330neo-93CH-3742191"
-  },
-  {
    "h": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
    "w": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
    "syms": [],
@@ -2288,28 +2356,44 @@
    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
   },
   {
-   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-19T19:31:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Le renseignement américain lie la GRU russe aux explosions meurtrières en Serbie",
+   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T18:44:46Z",
-   "url": "https://fr.investing.com/news/economy-news/le-renseignement-americain-lie-la-gru-russe-aux-explosions-meurtrieres-en-serbie-3742189"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:46:05.158040Z",
+   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
   },
   {
-   "h": "L’Iran signale deux nouveaux pétroliers touchés dans le détroit d’Ormuz",
+   "h": "A slow cruise up the Mekong through Laos",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T18:25:04Z",
-   "url": "https://fr.investing.com/news/economy-news/liran-signale-deux-nouveaux-petroliers-touches-dans-le-detroit-dormuz-3742188"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:46:05.158040Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos"
+  },
+  {
+   "h": "Japan's Aeon to install perovskite solar cells on shopping centers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:46:05.158040Z",
+   "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
+  },
+  {
+   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:46:05.158040Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
+  },
+  {
+   "h": "Trump hints at possible meeting with North Korea's Kim next year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:46:05.158040Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
   },
   {
    "h": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -2320,38 +2404,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-19T18:19:58Z",
    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-  },
-  {
-   "h": "Pourquoi BCA prédit la fin du marché haussier des actifs réels",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T17:21:20Z",
-   "url": "https://fr.investing.com/news/economy-news/pourquoi-bca-predit-la-fin-du-marche-haussier-des-actifs-reels-3742185"
-  },
-  {
-   "h": "Un dirigeant de Westinghouse Air Brake cède des actions pour 1,67 million $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T16:31:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-westinghouse-air-brake-cede-des-actions-pour-167-million--93CH-3742184"
-  },
-  {
-   "h": "Un dirigeant de Viavi Solutions cède des actions pour 104.061$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T16:16:59Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-viavi-solutions-cede-des-actions-pour-104061-93CH-3742183"
-  },
-  {
-   "h": "Andy Burnham veut remplacer la Chambre des lords par un sénat",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T16:10:24Z",
-   "url": "https://fr.investing.com/news/economy-news/andy-burnham-veut-remplacer-la-chambre-des-lords-par-un-senat-3742181"
   },
   {
    "h": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
@@ -2459,23 +2511,6 @@
    "mine": 1
   },
   {
-   "h": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
-   "w": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-19T14:00:00Z",
-   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-   "w": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-19T14:00:00Z",
-   "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
-  },
-  {
    "h": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "w": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
    "syms": [],
@@ -2522,22 +2557,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-19T12:55:27.559169Z",
    "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
-  },
-  {
-   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T12:55:27.559169Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
-  },
-  {
-   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T12:55:27.559169Z",
-   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
   },
   {
    "h": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
@@ -2642,30 +2661,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T08:54:10Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
-  },
-  {
-   "h": "Kashmir's iconic chinar trees threatened by development boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T08:44:43.460787Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
-  },
-  {
-   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T08:44:43.460787Z",
-   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
-  },
-  {
-   "h": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T08:44:43.460787Z",
-   "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
   },
   {
    "h": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
