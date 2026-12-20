@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:44:27.353056Z",
+ "generated_at": "2026-12-20T11:14:47.570873Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -797,19 +797,18 @@
    ]
   },
   "BTC": {
-   "p": 46371.2383,
-   "prev": 45702.8281,
-   "chg": 668.4102,
-   "pct": 1.46,
+   "p": 46386.1094,
+   "prev": 47046.8398,
+   "chg": -660.7305,
+   "pct": -1.4,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T05:44:27.353056Z",
+   "ts": "2026-12-20T11:14:47.570873Z",
    "open": 47038.0664,
    "lo": 46272.1719,
    "hi": 47038.0664,
-   "vol": 15117239296,
+   "vol": 13399781376,
    "h": [
-    59321.42,
     59959.48,
     59535.66,
     59621.58,
@@ -830,7 +829,8 @@
     43988.54,
     44772.54,
     45702.83,
-    46371.24
+    47046.84,
+    46386.11
    ]
   }
  },
@@ -1135,9 +1135,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6299268939776,
-   "pe": 14.0,
-   "fpe": 15.5928,
+   "mcap": 6333135847424,
+   "pe": 14.0753,
+   "fpe": 15.6766,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1145,7 +1145,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.223,
+   "divYield": 5.195,
    "target": 30.1235,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -1161,7 +1161,7 @@
    "cash": 247142006784,
    "debt": 360191000576,
    "fcf": 343484628992,
-   "w52lo": 0.0,
+   "w52lo": 23.29,
    "w52hi": 27.96,
    "evEbitda": 7.388,
    "earnTs": 1793707200,
@@ -1488,12 +1488,12 @@
    "netMargin": 69.306,
    "roe": 104.476,
    "debtEq": 2.576,
-   "cash": 71404003328,
+   "cash": 74913996800,
    "debt": 4744000000,
-   "fcf": 43818373120,
+   "fcf": 47328374784,
    "w52lo": 268.29,
    "w52hi": 1255.0,
-   "evEbitda": 5.44,
+   "evEbitda": 5.4,
    "earnTs": 1797541200,
    "earnStart": 1805918400,
    "earnEnd": 1805918400,
@@ -2207,12 +2207,161 @@
  ],
  "news": [
   {
-   "h": "Catherine N. Lux, grande actionnaire de Sempreon, cède des actions pour 688.602$",
+   "h": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "w": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+   "syms": [],
+   "src": "myFT — us companies",
+   "ts": "2026-12-20T11:00:01Z",
+   "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Un administrateur de QuickLogic vend des actions pour 14.120$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-20T05:02:23Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/catherine-n-lux-grande-actionnaire-de-sempreon-cede-des-actions-pour-688602-93CH-3742247"
+   "ts": "2026-12-20T10:31:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-quicklogic-vend-des-actions-pour-14120-93CH-3742275"
+  },
+  {
+   "h": "Le Sénat américain bloque le budget défense de 1.150 milliards $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T10:25:23Z",
+   "url": "https://fr.investing.com/news/economy-news/le-senat-americain-bloque-le-budget-defense-de-1150-milliards--3742274"
+  },
+  {
+   "h": "Un directeur du BlackRock MuniYield Quality Fund vend pour 8.210$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T10:16:16Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-du-blackrock-muniyield-quality-fund-vend-pour-8210-dactions-93CH-3742273"
+  },
+  {
+   "h": "Le PDG d’Amtech Systems achète pour 30.000$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T09:46:39Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-damtech-systems-achete-pour-30000-dactions-93CH-3742272"
+  },
+  {
+   "h": "Le directeur financier d’Amtech Systems achète pour 31.941$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T09:46:29Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-damtech-systems-achete-pour-31941-dactions-93CH-3742271"
+  },
+  {
+   "h": "La Chine reprend ses exportations de gallium vers les États-Unis",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T09:39:46Z",
+   "url": "https://fr.investing.com/news/economy-news/la-chine-reprend-ses-exportations-de-gallium-vers-les-etatsunis-3742269"
+  },
+  {
+   "h": "Iran bans sale of GTA 6 over violence and nudity",
+   "w": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-20T09:37:08Z",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Mario Gabelli cède pour 58.000$ d’actions du Bancroft Fund",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T09:16:25Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/mario-gabelli-cede-pour-58000-dactions-du-bancroft-fund-93CH-3742268"
+  },
+  {
+   "h": "Le PDG d’Axe Compute achète des actions pour 23.849$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T09:02:04Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-daxe-compute-achete-des-actions-pour-23849-93CH-3742265"
+  },
+  {
+   "h": "5 grands mouvements d’analystes sur l’IA : Anthropic en tête, Microsoft à l’achat",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T09:00:10Z",
+   "url": "https://fr.investing.com/news/stock-market-news/5-grands-mouvements-danalystes-sur-lia--anthropic-en-tete-microsoft-a-lachat-3742266"
+  },
+  {
+   "h": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
+   "w": "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se donner un gage de sérieux budgétaire.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T09:00:09Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html"
+  },
+  {
+   "h": "Burnham seeks to heal rift with King over House of Lords abolition",
+   "w": "Prime minister says unauthorised briefings against monarch, who has aired concerns over proposal, must ‘stop immediately’",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-20T08:57:31Z",
+   "url": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Un administrateur de TFS Financial achète pour 231.165$ d’actions ordinaires",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T08:46:38Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-tfs-financial-achete-pour-231165-dactions-ordinaires-93CH-3742264"
+  },
+  {
+   "h": "Dozens injured in Israel as anti-government protests turn violent",
+   "w": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-20T08:41:59Z",
+   "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+   "w": "Trente-deux économistes, parmi lesquels Thomas Lagoarde-Ségot, Léo Malherbe et Alban Mathieu, expliquent, dans une tribune au « Monde », que l’endettement de la France doit moins nous inquiéter que la crainte irrationnelle qu’il suscite.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T08:00:07Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html"
+  },
+  {
+   "h": "Taiwan's diplomatic scene bustles despite international exclusion",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T05:14:47.570873Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion"
+  },
+  {
+   "h": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T05:14:47.570873Z",
+   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
+  },
+  {
+   "h": "Japanese companies issue record $160bn in foreign-currency bonds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T05:14:47.570873Z",
+   "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
   },
   {
    "h": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
@@ -2221,7 +2370,7 @@
     "CAC"
    ],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-20T05:00:26Z",
+   "ts": "2026-12-20T05:00:21Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
   },
   {
@@ -2233,30 +2382,84 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
   },
   {
-   "h": "National Theatre should try on Wall Street’s methods as well as its money",
-   "w": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
-   "syms": [
-    "SPX"
-   ],
-   "src": "myFT — financials",
+   "h": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
+   "w": "An Asda café in Galashiels is a community ‘one-stop shop’ blurring often rigid divisions between different public services",
+   "syms": [],
+   "src": "myFT — europe",
    "ts": "2026-12-20T05:00:11Z",
-   "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1",
+   "url": "https://www.ft.com/content/792291d3-82b2-4286-82ef-129d3ff0767f?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Gratitude doesn’t have to be a platitude",
+   "w": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-20T05:00:11Z",
+   "url": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+   "w": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-20T05:00:11Z",
+   "url": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+   "w": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-20T05:00:11Z",
+   "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
    "mine": 1
   },
   {
    "h": "Shipowners look to Indian ports for safety as Iran steps up attacks",
    "w": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
    "syms": [],
-   "src": "myFT — emerging markets",
+   "src": "myFT — world",
    "ts": "2026-12-20T05:00:11Z",
    "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "National Theatre should try on Wall Street’s methods as well as its money",
+   "w": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
+   "syms": [
+    "SPX"
+   ],
+   "src": "myFT — world",
+   "ts": "2026-12-20T05:00:11Z",
+   "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "No one wants to be Ukraine’s ambassador to Washington",
+   "w": "Trump’s behaviour means Zelenskyy is struggling to fill one of his most important diplomatic posts",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-20T05:00:02Z",
+   "url": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Europe warned of threat to tax revenues from AI revolution",
+   "w": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-20T05:00:02Z",
+   "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
    "mine": 1
   },
   {
    "h": "Made in China: homegrown luxury brands challenge Europe’s old guard",
    "w": "Labels win over Chinese consumers with local designs and lower prices",
    "syms": [],
-   "src": "myFT — emerging markets",
+   "src": "myFT — world",
    "ts": "2026-12-20T05:00:02Z",
    "url": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
    "mine": 1
@@ -2265,91 +2468,54 @@
    "h": "India’s data centre backlash",
    "w": "Shortages of water underline anxiety about the build-out of AI infrastructure",
    "syms": [],
-   "src": "myFT — emerging markets",
+   "src": "myFT — world",
    "ts": "2026-12-20T05:00:02Z",
    "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Only one-third of English schools have meaningful AI policies",
+   "w": "Educators call for greater insights and guidance on use of the technology by students",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-20T05:00:02Z",
+   "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Sovereign wealth funds review UK property investments ahead of new tax",
+   "w": "Major investors in real estate such as Norway’s Norges Bank Investment Management and Singapore’s GIC consider impact on future projects",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-20T05:00:02Z",
+   "url": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
    "mine": 1
   },
   {
    "h": "How Iran fought back",
    "w": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
    "syms": [],
-   "src": "myFT — followed topic",
+   "src": "myFT — world",
    "ts": "2026-12-20T05:00:02Z",
    "url": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
    "mine": 1
   },
   {
-   "h": "La crise de livraison UniUni bloque plus de 100.000 colis aux États-Unis",
-   "w": "",
+   "h": "Year in a word: P(doom)",
+   "w": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:45:01Z",
-   "url": "https://fr.investing.com/news/company-news/la-crise-de-livraison-uniuni-bloque-plus-de-100000-colis-aux-etatsunis-3742245"
+   "src": "myFT — technology",
+   "ts": "2026-12-20T05:00:02Z",
+   "url": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+   "mine": 1
   },
   {
-   "h": "Le directeur d’Eastern acquiert des actions pour 35.956$",
-   "w": "",
+   "h": "I asked an AI bot to make my phone calls. Here's what happened",
+   "w": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:31:56Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-deastern-acquiert-des-actions-pour-35956-93CH-3742244"
-  },
-  {
-   "h": "Des initiés de Big Digital Energy achètent pour 137.009$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:17:27Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/des-inities-de-big-digital-energy-achetent-pour-137009-dactions-93CH-3742243"
-  },
-  {
-   "h": "Une directrice d’Eastern Co achète pour 25.162$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:16:43Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-deastern-co-achete-pour-25162-dactions-93CH-3742242"
-  },
-  {
-   "h": "Le PDG de Marvell Technology vend des actions pour 1,14 M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:02:20Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-marvell-technology-vend-des-actions-pour-114-m-93CH-3742241"
-  },
-  {
-   "h": "Un administrateur de RBC Bearings cède des actions pour 2,08M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:02:07Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-rbc-bearings-cede-des-actions-pour-208m-93CH-3742240"
-  },
-  {
-   "h": "Le département australien des Affaires intérieures touché par une cyberattaque",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T03:56:17Z",
-   "url": "https://fr.investing.com/news/economy-news/le-departement-australien-des-affaires-interieures-victime-dune-cyberattaque-3742238"
-  },
-  {
-   "h": "La directrice comptable de Maplebear cède des actions pour 169.826$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T03:47:03Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-comptable-de-maplebear-cede-des-actions-pour-169826-93CH-3742237"
-  },
-  {
-   "h": "Un dirigeant de DexCom vend des actions pour 132.294$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T03:32:14Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-dexcom-vend-des-actions-pour-132294-93CH-3742236"
+   "src": "BBC — Business",
+   "ts": "2026-12-20T00:40:33Z",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
@@ -2395,7 +2561,7 @@
    "h": "Vance booed by Republican activists as 2028 shadow campaign heats up",
    "w": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-19T22:08:57Z",
    "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
    "mine": 1
@@ -2507,30 +2673,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html"
   },
   {
-   "h": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T15:58:15.026508Z",
-   "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era"
-  },
-  {
-   "h": "Bali must put limits on its tourism boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T15:58:15.026508Z",
-   "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom"
-  },
-  {
-   "h": "Myanmar's mushrooming private schools face tighter regulations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T15:58:15.026508Z",
-   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
-  },
-  {
    "h": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
    "w": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
    "syms": [],
@@ -2582,7 +2724,7 @@
    "h": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
    "w": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-19T14:25:15Z",
    "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
    "mine": 1
@@ -2612,16 +2754,8 @@
    "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
   },
   {
-   "h": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-   "w": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T13:00:01Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html"
-  },
-  {
    "h": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
-   "w": "« La machine “Frontières” » (2/2). Ventes d’actions au groupe Bolloré, dons défiscalisés, passage sur CNews facturés, diversification de ses activités commerciales : l’ambitieux multientrepreneur d’extrême droite sait mettre à profit ses sociétés pour récolter de l’argent, souvent en échange d’actions d’influence et de propagande électorale.",
+   "w": "« La machine “Frontières” » (2/2). Ventes d’actions au groupe Bolloré, dons défiscalisés, passages sur CNews facturés, diversification de ses activités commerciales : l’ambitieux multientrepreneur d’extrême droite sait mettre à profit ses sociétés pour récolter de l’argent, souvent en échange d’actions d’influence et de propagande électorale.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T12:39:27Z",
@@ -2649,7 +2783,7 @@
    "h": "China pulls first screenings of ‘Dune: Part Three’",
    "w": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — companies",
    "ts": "2026-12-19T11:39:02Z",
    "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
    "mine": 1
@@ -2666,7 +2800,7 @@
    "h": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
    "w": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-19T11:00:00Z",
    "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
    "mine": 1
@@ -2698,15 +2832,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html"
   },
   {
-   "h": "From the archive: ‘Tell them I’m not a bad guy’",
-   "w": "The penitent forger who fooled museums across America. First published in 2011",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-19T09:01:02Z",
-   "url": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a",
-   "mine": 1
-  },
-  {
    "h": "Sports trends to watch in 2027",
    "w": "K-shaped media economy, stadium boom tensions, AI-proof investments and more",
    "syms": [],
@@ -2732,14 +2857,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html"
   },
   {
-   "h": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
-   "w": "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du gouvernement italien. Un « projet fou » pour l’ONG Transport & Environnement.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T07:34:46Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html"
-  },
-  {
    "h": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "w": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "syms": [],
@@ -2748,18 +2865,10 @@
    "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
   },
   {
-   "h": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
-   "w": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais d’une société civile immobilière.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T05:30:20Z",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
-  },
-  {
    "h": "The BBC’s real problem is with the public",
    "w": "While politicians debate the views and role of a core British institution, the audience is tuning out",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2026-12-19T05:00:41Z",
    "url": "https://www.ft.com/content/dca6fcd3-de98-41cd-9654-bcc85073d021",
    "mine": 1
@@ -2795,7 +2904,7 @@
    "h": "Macquarie hands KCom to lenders after £500mn writedown",
    "w": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2026-12-19T05:00:40Z",
    "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
    "mine": 1
@@ -2804,7 +2913,7 @@
    "h": "Speculation over further UK tax rises could deter investment, warn economists",
    "w": "Burnham’s decision not to explain how he will pay for his 10-year plan until next autumn risks creating uncertainty over the outlook for fiscal policy",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2026-12-19T05:00:40Z",
    "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1",
    "mine": 1
@@ -2831,7 +2940,7 @@
    "h": "Anthropic analysts take many paths to non-enlightenment",
    "w": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-19T05:00:30Z",
    "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
    "mine": 1
@@ -2849,7 +2958,7 @@
    "h": "What kids can learn from their first side hustle",
    "w": "‘Gen Alpha’ are taking their financial future into their own hands",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2026-12-19T05:00:21Z",
    "url": "https://www.ft.com/content/8696804e-3dbb-4fcf-95be-7a858c98c3cc?syn-25a6b1a6=1",
    "mine": 1
@@ -2873,21 +2982,21 @@
    "mine": 1
   },
   {
-   "h": "Could Christmas toys of yesteryear beat the stock market?",
-   "w": "Nostalgia powers returns from collectible toys, but they struggle to beat global stocks",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-19T05:00:20Z",
-   "url": "https://www.ft.com/content/5634a936-15de-4ae7-b988-a84120acdf24?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial",
    "w": "What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?",
    "syms": [],
    "src": "myFT — us",
    "ts": "2026-12-19T05:00:20Z",
    "url": "https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690",
+   "mine": 1
+  },
+  {
+   "h": "Could Christmas toys of yesteryear beat the stock market?",
+   "w": "Nostalgia powers returns from collectible toys, but they struggle to beat global stocks",
+   "syms": [],
+   "src": "myFT — world uk",
+   "ts": "2026-12-19T05:00:20Z",
+   "url": "https://www.ft.com/content/5634a936-15de-4ae7-b988-a84120acdf24?syn-25a6b1a6=1",
    "mine": 1
   },
   {
@@ -2900,41 +3009,12 @@
    "mine": 1
   },
   {
-   "h": "A safe space for Christmas: inside Burnham’s drive to end rough sleeping",
-   "w": "While the PM’s initiative has helped some people on the streets, the need for wraparound care makes the issue complex",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-19T05:00:13Z",
-   "url": "https://www.ft.com/content/631f7817-301f-4ef1-9022-3be875a38d72?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Avanti! The radical reinvention of Venezia FC",
-   "w": "The club has Serie A status, wealthy owners and a new stadium in the works. Can it save its soul?",
-   "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-12-19T05:00:12Z",
-   "url": "https://www.ft.com/content/e4807c7e-9a92-4e95-8c56-434517983316",
-   "mine": 1
-  },
-  {
    "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "w": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-19T04:28:46Z",
    "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-  },
-  {
-   "h": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-   "w": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "myFT — us",
-   "ts": "2026-12-18T23:46:30Z",
-   "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-   "mine": 1
   },
   {
    "h": "Jim Cramer’s guide to investing: two lessons every investor should learn",
@@ -2947,24 +3027,6 @@
    "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
   },
   {
-   "h": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-   "w": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-18T22:58:07Z",
-   "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Cambridge university chancellor investigated over sexual misconduct allegations",
-   "w": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
-   "syms": [],
-   "src": "myFT — world uk",
-   "ts": "2026-12-18T22:25:29Z",
-   "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "w": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "syms": [
@@ -2975,64 +3037,12 @@
    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
   },
   {
-   "h": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
-   "w": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
-   "syms": [
-    "SPX"
-   ],
-   "src": "myFT — us",
-   "ts": "2026-12-18T21:19:26Z",
-   "url": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "France adopts pre-election budget, warding off market backlash",
-   "w": "Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions",
+   "h": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "w": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
    "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-12-18T21:17:08Z",
-   "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "US stocks extend gains after one-day surge",
-   "w": "Wall Street reverses early losses to add to Thursday’s big rally",
-   "syms": [
-    "SPX"
-   ],
-   "src": "myFT — europe",
-   "ts": "2026-12-18T21:06:15Z",
-   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "How cyber hackers stole Australia’s Christmas",
-   "w": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
-   "syms": [],
-   "src": "myFT — economy",
-   "ts": "2026-12-18T21:00:09Z",
-   "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-   "mine": 1
-  },
-  {
-   "h": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-   "w": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-   "syms": [
-    "SPX"
-   ],
-   "src": "myFT — us",
-   "ts": "2026-12-18T20:44:52Z",
-   "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-   "w": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-18T20:10:32Z",
-   "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
-   "mine": 1
+   "src": "CNBC — Markets",
+   "ts": "2026-12-18T21:27:34Z",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
   },
   {
    "h": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -3051,22 +3061,6 @@
    "src": "ECB — press releases",
    "ts": "2026-12-18T14:00:00Z",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-  },
-  {
-   "h": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "w": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-18T12:20:42Z",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Huge demand for Grand Theft Auto VI drives up shop sales",
-   "w": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-18T10:28:56Z",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "summary": {
