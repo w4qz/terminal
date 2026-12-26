@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:29:15.896757Z",
+ "generated_at": "2026-12-26T22:21:31.012348Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -550,8 +550,8 @@
    "prev": 1.0675,
    "chg": 0.003,
    "pct": 0.28,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (EURUSD=X) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.0708,
    "lo": 1.0697,
@@ -622,8 +622,8 @@
    "prev": 1.275,
    "chg": 0.0046,
    "pct": 0.36,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.279,
    "lo": 1.2772,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49619.3516,
+   "p": 49159.8086,
    "prev": 49856.1289,
-   "chg": -236.7773,
-   "pct": -0.47,
+   "chg": -696.3203,
+   "pct": -1.4,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T18:29:15.896757Z",
+   "ts": "2026-12-26T22:21:31.012348Z",
    "open": 49857.8828,
    "lo": 48717.707,
    "hi": 50038.7812,
-   "vol": 17037352960,
+   "vol": 15962200064,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    49619.35
+    49159.81
    ]
   }
  },
@@ -931,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2792,
+   "fpe": 19.2601,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -974,9 +974,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.3116,
+   "pe": 15.2956,
    "fpe": 18.9385,
-   "eps": 19.13,
+   "eps": 19.15,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1101,9 +1101,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 56.576,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 46.6106,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1127,7 +1127,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 646.4583
+   "pe_ns": 674.5652
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1180,9 +1180,9 @@
    "ccy": "USD",
    "mcap": 1883668611072,
    "pe": 25.1412,
-   "fpe": 20.7236,
+   "fpe": 20.724,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1223,9 +1223,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 181.7653,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.159,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1253,7 +1253,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.2444
+   "pe_ns": 432.4395
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 47.4182,
-   "fpe": 38.6496,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 45.1848,
+   "fpe": 38.6302,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1595,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2723,
+   "fpe": 27.3257,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1634,10 +1634,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 36.3157,
-   "fpe": 26.1146,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 35.9365,
+   "fpe": 26.0871,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1767,9 +1767,9 @@
    "ccy": "EUR",
    "mcap": 490174283776,
    "pe": 36.3579,
-   "fpe": 22.3195,
+   "fpe": 22.3018,
    "eps": 34.98,
-   "feps": 56.9816,
+   "feps": 57.0268,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1810,9 +1810,9 @@
    "ccy": "USD",
    "mcap": 597182513152,
    "pe": 35.8707,
-   "fpe": 29.5684,
+   "fpe": 29.5626,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1853,10 +1853,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.2783,
-   "fpe": 18.0367,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 50.714,
+   "fpe": 18.0244,
+   "eps": 5.77,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1895,9 +1895,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.3987,
+   "pe": 15.0994,
    "fpe": 12.9042,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1939,9 +1939,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 46.9978,
+   "pe": 47.984,
    "fpe": 41.9645,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1974,7 +1974,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1983,10 +1983,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 136.9474,
-   "fpe": 81.1176,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 139.7047,
+   "fpe": 81.795,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2110,7 +2110,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11152260096,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2153,13 +2153,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.6709,
-   "shares": 572600000,
-   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2211,6 +2206,95 @@
  ],
  "news": [
   {
+   "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "w": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-26T21:04:40Z",
+   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+  },
+  {
+   "h": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "w": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T19:58:00Z",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
+   "w": "Kataib Hizbollah escalates tensions with Ali al-Zaidi as he tries to bring the country’s armed groups under government control",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-26T19:48:09Z",
+   "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "w": "“Her employer does not offer any retirement plan.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T19:30:00Z",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Un navire de guerre américain repéré près de Cuba, des ravitailleurs déployés en Floride",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-26T19:23:35Z",
+   "url": "https://fr.investing.com/news/most-popular-news/un-navire-de-guerre-americain-repere-pres-de-cuba-des-ravitailleurs-deployes-en-floride-3746267"
+  },
+  {
+   "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "w": "“I cannot get my head around spending.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T19:15:00Z",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Rogers Communications du Canada victime d’un incident de cybersécurité",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-26T18:53:05Z",
+   "url": "https://fr.investing.com/news/stock-market-news/rogers-communications-victime-dun-incident-de-cybersecurite-au-canada-3746265"
+  },
+  {
+   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T18:45:00Z",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
+   "w": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-26T18:40:51Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
+  },
+  {
+   "h": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "w": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T18:38:00Z",
+   "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories"
+  },
+  {
+   "h": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "w": "“We’re both married, and over the decades we’ve raised children.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T18:30:00Z",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
+  },
+  {
    "h": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "w": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
    "syms": [],
@@ -2251,20 +2335,44 @@
    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
   },
   {
-   "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "w": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+   "h": "Middle East LNG shipping recovers to 50% of precrisis level",
+   "w": "",
    "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-26T17:15:53Z",
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T16:21:31.012348Z",
+   "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
   },
   {
-   "h": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-   "w": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+   "h": "Foreign buyers snap up Japan companies at record pace in 2026",
+   "w": "",
    "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T17:10:00Z",
-   "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T16:21:31.012348Z",
+   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
+  },
+  {
+   "h": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T16:21:31.012348Z",
+   "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym"
+  },
+  {
+   "h": "Taiwan's 'family friendly' tech industry holds back working moms",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T16:21:31.012348Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms"
+  },
+  {
+   "h": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T16:21:31.012348Z",
+   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction"
   },
   {
    "h": "Des pétroliers russes de GNL se précipitent vers les ports de l’UE avant l’interdiction du 1er janvier",
@@ -2293,36 +2401,12 @@
    "url": "https://fr.investing.com/news/stock-market-news/renault-alerte-les-proprietaires-dalpine-a390-sur-un-risque-dincendie-3746259"
   },
   {
-   "h": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-   "w": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T15:42:00Z",
-   "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories"
-  },
-  {
-   "h": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "w": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T15:10:00Z",
-   "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories"
-  },
-  {
    "h": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
    "w": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-26T14:06:01Z",
    "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html"
-  },
-  {
-   "h": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "w": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T14:04:00Z",
-   "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories"
   },
   {
    "h": "Global real house prices suffer longest losing streak since 2008",
@@ -2349,25 +2433,6 @@
    "ts": "2026-12-26T13:23:33Z",
    "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
    "mine": 1
-  },
-  {
-   "h": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-   "w": "Nvidia and Micron are poised to lift S&amp;P 500 profit growth for one more year. Then come the tough questions.",
-   "syms": [
-    "NVDA",
-    "SPX"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T13:01:00Z",
-   "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
-  },
-  {
-   "h": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-   "w": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T12:35:00Z",
-   "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories"
   },
   {
    "h": "NATO sounds out Japan on joint procurement pact for defense equipment",
@@ -2402,11 +2467,11 @@
    "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
   },
   {
-   "h": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+   "h": "Renault immobilise plus de 1 100 voitures Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
    "w": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-26T12:06:23Z",
+   "ts": "2026-12-26T12:06:21Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"
   },
   {
@@ -2524,22 +2589,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-26T07:43:27.325607Z",
    "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
-  },
-  {
-   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T07:43:27.325607Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
-  },
-  {
-   "h": "Prévisions USD/JPY de Citi pour 2027 : taux et objectifs de change",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T07:33:52Z",
-   "url": "https://fr.investing.com/news/forex-news/previsions-usdjpy-de-citi-pour-2027--taux-et-objectifs-de-change-3746246"
   },
   {
    "h": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -2664,21 +2713,21 @@
    "mine": 1
   },
   {
-   "h": "The noisiest London Underground journeys, measured",
-   "w": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-26T05:00:10Z",
-   "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "Amazon falls further behind Starlink in satellite internet race",
    "w": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
    "syms": [],
    "src": "myFT — us",
    "ts": "2026-12-26T05:00:10Z",
    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "The noisiest London Underground journeys, measured",
+   "w": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
+   "syms": [],
+   "src": "myFT — world uk",
+   "ts": "2026-12-26T05:00:10Z",
+   "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
    "mine": 1
   },
   {
@@ -2709,14 +2758,6 @@
    "mine": 1
   },
   {
-   "h": "La Corée du Sud lance la conception d’un sous-marin nucléaire",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T04:36:53Z",
-   "url": "https://fr.investing.com/news/economy-news/la-coree-du-sud-lance-la-conception-dun-sousmarin-nucleaire-3746244"
-  },
-  {
    "h": "The wild year in the world’s hottest stock market",
    "w": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
    "syms": [],
@@ -2726,14 +2767,6 @@
    "mine": 1
   },
   {
-   "h": "10 ways Asia could come unstuck in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T00:34:18.958614Z",
-   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
-  },
-  {
    "h": "Finland says downed object was probably a Russian cruise missile",
    "w": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
    "syms": [],
@@ -2741,32 +2774,6 @@
    "ts": "2026-12-25T23:29:11Z",
    "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Stronger cryptography is key to building US alliances in Asia and beyond",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T18:30:10.326496Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
-  },
-  {
-   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T18:30:10.326496Z",
-   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
-  },
-  {
-   "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T18:30:10.326496Z",
-   "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat"
   },
   {
    "h": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
@@ -2828,14 +2835,6 @@
    "ts": "2026-12-25T14:00:08Z",
    "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
-   "w": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-25T14:00:06Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
   },
   {
    "h": "Amazon opens door to AI shopping assistants despite ad revenue threat",
@@ -3060,15 +3059,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-24T14:18:35Z",
    "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
-  },
-  {
-   "h": "Russia and Ukraine largely observe holiday ceasefire",
-   "w": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
-   "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-12-24T14:02:45Z",
-   "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-   "mine": 1
   }
  ],
  "summary": {
