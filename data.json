@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:15:13.632371Z",
+ "generated_at": "2026-12-27T19:53:06.349593Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -443,7 +443,7 @@
    "prev": 25939.9297,
    "chg": 365.6895,
    "pct": 1.41,
-   "st": "EOD",
+   "st": "STALE",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
    "ts": "2026-12-23T16:30:00Z",
    "open": 26165.75,
@@ -517,7 +517,7 @@
    "prev": 6173.0298,
    "chg": 68.79,
    "pct": 1.11,
-   "st": "EOD",
+   "st": "STALE",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
    "ts": "2026-12-23T16:30:00Z",
    "h": [
@@ -793,17 +793,17 @@
    ]
   },
   "BTC": {
-   "p": 49813.1211,
+   "p": 50184.8203,
    "prev": 49297.6445,
-   "chg": 515.4766,
-   "pct": 1.05,
+   "chg": 887.1758,
+   "pct": 1.8,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T15:15:13.632371Z",
+   "ts": "2026-12-27T19:53:06.349593Z",
    "open": 49297.4648,
    "lo": 49126.2188,
-   "hi": 50029.5078,
-   "vol": 13302666240,
+   "hi": 50240.7773,
+   "vol": 14079035392,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +826,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49813.12
+    50184.82
    ]
   }
  },
@@ -1159,7 +1159,7 @@
    "fcf": 343484628992,
    "w52lo": 23.29,
    "w52hi": 27.96,
-   "evEbitda": 7.453,
+   "evEbitda": 7.399,
    "earnTs": 1793707200,
    "earnStart": 1804845600,
    "earnEnd": 1804845600,
@@ -1324,7 +1324,7 @@
    "cash": 214822889193472,
    "debt": 17191232602112,
    "fcf": 118200394055680,
-   "w52lo": 118200.0,
+   "w52lo": 0.0,
    "w52hi": 374500.0,
    "evEbitda": 3.12,
    "earnTs": 1793167200,
@@ -1444,7 +1444,7 @@
    "debtEq": 5.865,
    "cash": 114464946913280,
    "debt": 18127760916480,
-   "w52lo": 625000.0,
+   "w52lo": 0.0,
    "w52hi": 2987000.0,
    "evEbitda": 3.431,
    "earnTs": 1793080800,
@@ -2207,6 +2207,155 @@
  ],
  "news": [
   {
+   "h": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "w": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-27T19:16:26Z",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "w": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T18:29:00Z",
+   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
+  },
+  {
+   "h": "US builds up military presence near Cuba as speculation of strike mounts",
+   "w": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-27T18:13:58Z",
+   "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+   "w": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-27T18:09:48Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html"
+  },
+  {
+   "h": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+   "w": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le creusement des inégalités.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-27T18:00:05Z",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
+  },
+  {
+   "h": "Planning for united Ireland to be stepped up, says deputy Irish PM",
+   "w": "Proposals for ‘next natural step’ towards reunification likely to be presented next year, Simon Harris insists, but UK government dismisses possibility of a border poll",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-27T17:41:45Z",
+   "url": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "BofA identifie 5 opportunités de marché face aux mutations démographiques américaines",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T17:34:52Z",
+   "url": "https://fr.investing.com/news/stock-market-news/bofa-identifie-5-opportunites-de-marche-face-aux-mutations-demographiques-americaines-3746295"
+  },
+  {
+   "h": "Kremlin’s war against Ukraine spills across borders",
+   "w": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2026-12-27T17:03:44Z",
+   "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "AI debt insurance cost surges to record level",
+   "w": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+   "syms": [],
+   "src": "myFT — companies",
+   "ts": "2026-12-27T17:00:00Z",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T17:00:00Z",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T16:45:00Z",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Piper Sandler anticipe un rebond surprise du marché immobilier en 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T16:35:15Z",
+   "url": "https://fr.investing.com/news/stock-market-news/piper-sandler-anticipe-un-rebond-surprise-du-marche-immobilier-en-2027-3746294"
+  },
+  {
+   "h": "Bank of America sélectionne ses meilleures valeurs de consommation de base américaines pour 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T16:26:26Z",
+   "url": "https://fr.investing.com/news/stock-market-news/bank-of-america-selectionne-ses-meilleures-valeurs-de-consommation-de-base-americaines-pour-2027-3746292"
+  },
+  {
+   "h": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "w": "“My career was in finance, so I am savvier than many about money.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T16:25:00Z",
+   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Historic Paris BHV department store closes after 170 years",
+   "w": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-27T16:09:39Z",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+   "w": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2026-12-27T15:37:27Z",
+   "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+   "mine": 1
+  },
+  {
+   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T15:30:00Z",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "w": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T15:25:00Z",
+   "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
+  },
+  {
    "h": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
    "w": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
    "syms": [
@@ -2233,14 +2382,6 @@
    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
   },
   {
-   "h": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "w": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-27T14:00:47Z",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "h": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
    "w": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
    "syms": [
@@ -2249,6 +2390,40 @@
    "src": "MarketWatch",
    "ts": "2026-12-27T14:00:00Z",
    "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
+  },
+  {
+   "h": "US popularity among Japanese falls to record low amid Iran war",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T13:53:06.349593Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war"
+  },
+  {
+   "h": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T13:53:06.349593Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+  },
+  {
+   "h": "Middle East LNG shipping recovers to 50% of precrisis level",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T13:53:06.349593Z",
+   "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
+  },
+  {
+   "h": "Foreign buyers snap up Japan companies at record pace in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T13:53:06.349593Z",
+   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
   },
   {
    "h": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
@@ -2347,23 +2522,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html"
   },
   {
-   "h": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-   "w": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-27T10:27:15Z",
-   "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-   "mine": 1
-  },
-  {
-   "h": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
-   "w": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-27T09:56:13Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html"
-  },
-  {
    "h": "Japan's SMFG set to acquire India's Yes Bank",
    "w": "",
    "syms": [],
@@ -2396,20 +2554,20 @@
    "url": "https://fr.investing.com/news/stock-market-news/ubs-devoile-ses-13-valeurs-biotechs-small-et-midcap-favorites-pour-2027-3746284"
   },
   {
+   "h": "Record rush to court before no-fault evictions ended",
+   "w": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-27T08:03:38Z",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "h": "L’association chinoise des valeurs mobilières appelle à soutenir les marchés",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-27T06:41:51Z",
    "url": "https://fr.investing.com/news/stock-market-news/lassociation-chinoise-des-valeurs-mobilieres-appelle-a-soutenir-les-marches-3746282"
-  },
-  {
-   "h": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "w": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-27T06:27:00Z",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
   },
   {
    "h": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
@@ -2589,7 +2747,7 @@
    "syms": [
     "BRENT"
    ],
-   "src": "myFT — world",
+   "src": "myFT — middle east north africa",
    "ts": "2026-12-27T05:00:11Z",
    "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
    "mine": 1
@@ -2603,28 +2761,10 @@
    "url": "https://fr.investing.com/news/economy-news/des-comptes-de-paiement-chinois-vises-par-des-cyberattaques-assistees-par-ia-3746279"
   },
   {
-   "h": "Le Bitcoin frôle les 50.000$, mais le sentiment reste morose",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T03:42:15Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-se-maintient-pres-de-49000-sous-la-pression-des-taux-et-des-liquidites-3746277"
-  },
-  {
-   "h": "Musk annonce que SpaceX offrira deux actions aux nouveaux comptes enfants",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T03:09:24Z",
-   "url": "https://fr.investing.com/news/stock-market-news/musk-annonce-que-spacex-offrira-deux-actions-aux-nouveaux-comptes-enfants-3746275"
-  },
-  {
    "h": "Japan’s infrastructure ‘time bombs’",
    "w": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — economy",
    "ts": "2026-12-27T02:00:10Z",
    "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
    "mine": 1
@@ -2671,14 +2811,6 @@
    "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
   },
   {
-   "h": "SK Hynix lance la production en masse de ses puces HBM4E nouvelle génération",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T00:25:33Z",
-   "url": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273"
-  },
-  {
    "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "w": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "syms": [],
@@ -2687,54 +2819,12 @@
    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
   },
   {
-   "h": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "w": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T19:58:00Z",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
-  },
-  {
    "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
    "ts": "2026-12-26T19:48:50.187511Z",
    "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
-  },
-  {
-   "h": "Footloose in north Bali: Taking the less-traveled path",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T19:48:50.187511Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
-  },
-  {
-   "h": "Stronger cryptography is key to building US alliances in Asia and beyond",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T19:48:50.187511Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
-  },
-  {
-   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T19:48:50.187511Z",
-   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
-  },
-  {
-   "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T19:48:50.187511Z",
-   "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat"
   },
   {
    "h": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
@@ -2746,44 +2836,12 @@
    "mine": 1
   },
   {
-   "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "w": "“I cannot get my head around spending.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T19:15:00Z",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-  },
-  {
-   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T18:45:00Z",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-  },
-  {
    "h": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
    "w": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-26T18:40:51Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
-  },
-  {
-   "h": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-   "w": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T18:38:00Z",
-   "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories"
-  },
-  {
-   "h": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "w": "“We’re both married, and over the decades we’ve raised children.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T18:30:00Z",
-   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
   },
   {
    "h": "Boxing Day sales footfall down 11% year on year",
@@ -2931,14 +2989,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
   },
   {
-   "h": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
-   "w": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais vendues comme de précieux vestiges métalliques, délestés de toute interdiction légale.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-26T05:00:21Z",
-   "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html"
-  },
-  {
    "h": "German winemakers go teetotal as drinkers shy away from alcohol",
    "w": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
    "syms": [],
@@ -2984,42 +3034,6 @@
    "mine": 1
   },
   {
-   "h": "China dominates DR Congo mining despite US drive for share of spoils",
-   "w": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-26T05:00:19Z",
-   "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Foreign universities step up India campus openings",
-   "w": "Push comes as institutions in the UK and US experience sharp falls in student recruitment from abroad",
-   "syms": [],
-   "src": "myFT — emerging markets",
-   "ts": "2026-12-26T05:00:19Z",
-   "url": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Amazon falls further behind Starlink in satellite internet race",
-   "w": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-26T05:00:10Z",
-   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "The noisiest London Underground journeys, measured",
-   "w": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
-   "syms": [],
-   "src": "myFT — world uk",
-   "ts": "2026-12-26T05:00:10Z",
-   "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
    "h": "China warns of global economic chaos over US chip law",
    "w": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "syms": [],
@@ -3052,22 +3066,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-25T00:22:25Z",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-  },
-  {
-   "h": "Business is booming in the year-round Christmas town",
-   "w": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-24T22:35:24Z",
-   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
-  },
-  {
-   "h": "Demand for cash jumps in Canada after cyber-attack warning",
-   "w": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-24T19:16:27Z",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "summary": {
