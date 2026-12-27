@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:21:31.012348Z",
+ "generated_at": "2026-12-27T01:48:50.187511Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -622,14 +622,13 @@
    "prev": 1.275,
    "chg": 0.0046,
    "pct": 0.36,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-25T22:30:00Z",
-   "open": 1.279,
-   "lo": 1.2772,
-   "hi": 1.2798,
+   "open": 1.2796,
+   "lo": 1.2796,
+   "hi": 1.2796,
    "h": [
-    1.311183,
     1.311303,
     1.310736,
     1.30965,
@@ -650,7 +649,8 @@
     1.278347,
     1.27781,
     1.279771,
-    1.275022
+    1.275022,
+    1.27964
    ]
   },
   "DXY": {
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49159.8086,
+   "p": 49262.4805,
    "prev": 49856.1289,
-   "chg": -696.3203,
-   "pct": -1.4,
+   "chg": -593.6484,
+   "pct": -1.19,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T22:21:31.012348Z",
-   "open": 49857.8828,
-   "lo": 48717.707,
-   "hi": 50038.7812,
-   "vol": 15962200064,
+   "ts": "2026-12-27T01:48:50.187511Z",
+   "open": 49297.4648,
+   "lo": 49168.7539,
+   "hi": 49397.9453,
+   "vol": 14953796608,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    49159.81
+    49262.48
    ]
   }
  },
@@ -2206,6 +2206,22 @@
  ],
  "news": [
   {
+   "h": "SK Hynix lance la production en masse de ses puces HBM4E nouvelle génération",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T00:25:33Z",
+   "url": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273"
+  },
+  {
+   "h": "Coinbase victime d’un piratage le jour de Noël via une faille de dépôt",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-26T22:21:26Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/coinbase-victime-dun-piratage-le-jour-de-noel-via-une-faille-de-depot-3746270"
+  },
+  {
    "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "w": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "syms": [],
@@ -2220,6 +2236,48 @@
    "src": "MarketWatch",
    "ts": "2026-12-26T19:58:00Z",
    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T19:48:50.187511Z",
+   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
+  },
+  {
+   "h": "Footloose in north Bali: Taking the less-traveled path",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T19:48:50.187511Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
+  },
+  {
+   "h": "Stronger cryptography is key to building US alliances in Asia and beyond",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T19:48:50.187511Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
+  },
+  {
+   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T19:48:50.187511Z",
+   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
+  },
+  {
+   "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T19:48:50.187511Z",
+   "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat"
   },
   {
    "h": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
@@ -2451,22 +2509,6 @@
    "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters"
   },
   {
-   "h": "Japan greenlights draft budget with record spending hikes",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T12:29:15.896757Z",
-   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
-  },
-  {
-   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T12:29:15.896757Z",
-   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
-  },
-  {
    "h": "Renault immobilise plus de 1 100 voitures Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
    "w": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur.",
    "syms": [],
@@ -2549,46 +2591,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-26T09:00:10Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html"
-  },
-  {
-   "h": "Japan Airlines et ANA annulent 117 vols en raison d’une tempête de neige",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T08:14:01Z",
-   "url": "https://fr.investing.com/news/stock-market-news/japan-airlines-et-ana-annulent-117-vols-en-raison-dune-tempete-de-neige-3746250"
-  },
-  {
-   "h": "L’Éthiopie rejette les accusations d’attaques des RSF depuis son territoire",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T08:05:38Z",
-   "url": "https://fr.investing.com/news/economy-news/lethiopie-rejette-les-accusations-dattaques-des-rsf-depuis-son-territoire-3746248"
-  },
-  {
-   "h": "Myanmar property boom at crossroads as construction delays sap confidence",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T07:43:27.325607Z",
-   "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
-  },
-  {
-   "h": "Japan automakers log record China investment deficit as sales drop",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T07:43:27.325607Z",
-   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
-  },
-  {
-   "h": "Thai Airways appoints company veteran as first female CEO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T07:43:27.325607Z",
-   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
   },
   {
    "h": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
