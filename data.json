@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:07:17.723443Z",
+ "generated_at": "2027-01-01T12:48:00.102242Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -86,7 +86,7 @@
    "open": 7314.3701,
    "lo": 7217.9199,
    "hi": 7322.6001,
-   "vol": 2139651000,
+   "vol": 4319710000,
    "h": [
     7404.2,
     7401.26,
@@ -113,17 +113,17 @@
    ]
   },
   "NDX": {
-   "p": 27264.3613,
+   "p": 27264.3594,
    "prev": 27555.1797,
-   "chg": -290.8184,
+   "chg": -290.8203,
    "pct": -1.06,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-31T21:00:00Z",
-   "open": 27521.291,
-   "lo": 27027.9375,
-   "hi": 27536.7168,
-   "vol": 1052304000,
+   "open": 27521.2891,
+   "lo": 27027.9395,
+   "hi": 27536.7207,
+   "vol": 6931840000,
    "h": [
     27523.77,
     27367.56,
@@ -154,13 +154,13 @@
    "prev": 49962.5117,
    "chg": -441.7305,
    "pct": -0.88,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^DJI) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^DJI)",
    "ts": "2026-12-31T21:00:00Z",
    "open": 49843.8711,
    "lo": 49236.8594,
    "hi": 49843.8711,
-   "vol": 373683592,
+   "vol": 373680000,
    "h": [
     50935.33,
     51257.32,
@@ -187,16 +187,17 @@
    ]
   },
   "RUT": {
-   "p": 2621.4421,
+   "p": 2621.4399,
    "prev": 2645.1799,
-   "chg": -23.7378,
+   "chg": -23.74,
    "pct": -0.9,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^RUT)",
    "ts": "2026-12-31T21:00:00Z",
-   "open": 2638.0334,
-   "lo": 2600.3259,
-   "hi": 2638.3472,
+   "open": 2638.03,
+   "lo": 2600.3301,
+   "hi": 2638.3501,
+   "vol": 4319710000,
    "h": [
     2766.06,
     2781.24,
@@ -554,9 +555,9 @@
    "prev": 1.0597,
    "chg": -0.0045,
    "pct": -0.43,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2027-01-01T04:07:17.723443Z",
+   "ts": "2027-01-01T04:30:00Z",
    "open": 1.0552,
    "lo": 1.0552,
    "hi": 1.0552,
@@ -586,15 +587,15 @@
    ]
   },
   "USDJPY": {
-   "p": 162.864,
+   "p": 162.55,
    "prev": 162.427,
-   "chg": 0.437,
-   "pct": 0.27,
+   "chg": 0.123,
+   "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2027-01-01T04:00:00Z",
+   "ts": "2027-01-01T12:48:00.102242Z",
    "open": 162.864,
-   "lo": 162.864,
+   "lo": 162.55,
    "hi": 162.864,
    "h": [
     160.71,
@@ -618,7 +619,7 @@
     162.58,
     162.74,
     162.43,
-    162.86
+    162.55
    ]
   },
   "GBPUSD": {
@@ -626,9 +627,9 @@
    "prev": 1.2701,
    "chg": -0.0034,
    "pct": -0.27,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2027-01-01T04:07:17.723443Z",
+   "ts": "2027-01-01T04:45:00Z",
    "open": 1.2667,
    "lo": 1.2667,
    "hi": 1.2667,
@@ -665,9 +666,9 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-31T23:15:00Z",
-   "open": 106.951,
+   "open": 106.95,
    "lo": 106.71,
-   "hi": 107.506,
+   "hi": 107.51,
    "h": [
     104.72,
     104.84,
@@ -690,17 +691,21 @@
     106.4,
     106.81,
     107.0,
-    107.45
+    107.44
    ]
   },
   "XAU": {
-   "p": 3588.8999,
+   "p": 3596.7,
    "prev": 3533.6001,
-   "chg": 55.2998,
-   "pct": 1.56,
+   "chg": 63.0999,
+   "pct": 1.79,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-31T00:00:00Z",
+   "open": 3537.3999,
+   "lo": 3519.3999,
+   "hi": 3606.0,
+   "vol": 105471,
    "h": [
     3627.7,
     3679.5,
@@ -723,17 +728,21 @@
     3603.1,
     3564.2,
     3533.6,
-    3588.9
+    3596.7
    ]
   },
   "CL": {
-   "p": 80.64,
+   "p": 80.87,
    "prev": 76.36,
-   "chg": 4.28,
-   "pct": 5.61,
+   "chg": 4.51,
+   "pct": 5.91,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-31T00:00:00Z",
+   "open": 77.43,
+   "lo": 77.19,
+   "hi": 81.64,
+   "vol": 175447,
    "h": [
     86.41,
     86.99,
@@ -756,17 +765,21 @@
     79.89,
     78.93,
     76.36,
-    80.64
+    80.87
    ]
   },
   "BRENT": {
-   "p": 90.26,
+   "p": 90.33,
    "prev": 87.03,
-   "chg": 3.23,
-   "pct": 3.71,
+   "chg": 3.3,
+   "pct": 3.79,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-31T00:00:00Z",
+   "open": 85.47,
+   "lo": 85.24,
+   "hi": 90.41,
+   "vol": 25036,
    "h": [
     94.79,
     95.33,
@@ -789,23 +802,22 @@
     90.15,
     89.37,
     87.03,
-    90.26
+    90.33
    ]
   },
   "BTC": {
-   "p": 49141.7305,
-   "prev": 49938.2031,
-   "chg": -796.4727,
-   "pct": -1.59,
+   "p": 49246.5586,
+   "prev": 49323.1875,
+   "chg": -76.6289,
+   "pct": -0.16,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T04:07:17.723443Z",
+   "ts": "2027-01-01T12:48:00.102242Z",
    "open": 49322.4375,
-   "lo": 49080.5234,
-   "hi": 49405.0664,
-   "vol": 24310386688,
+   "lo": 49060.9336,
+   "hi": 49581.5977,
+   "vol": 19597584384,
    "h": [
-    46876.63,
     46930.45,
     47602.06,
     47585.77,
@@ -826,7 +838,8 @@
     48965.03,
     48033.08,
     49938.2,
-    49141.73
+    49323.19,
+    49246.56
    ]
   }
  },
@@ -838,9 +851,9 @@
    "industry": "Consumer Electronics",
    "ccy": "USD",
    "mcap": 4902140510208,
-   "pe": 37.8597,
+   "pe": 37.5646,
    "fpe": 31.905,
-   "eps": 8.91,
+   "eps": 8.98,
    "feps": 10.5729,
    "revTTM": 478833999872,
    "netIncome": 132175003648,
@@ -882,9 +895,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 3236400201728,
-   "pe": 14.6736,
+   "pe": 14.4844,
    "fpe": 8.1037,
-   "eps": 9.19,
+   "eps": 9.31,
    "feps": 16.6406,
    "revTTM": 361808003072,
    "netIncome": 226256994304,
@@ -927,9 +940,9 @@
    "ccy": "USD",
    "mcap": 3396072898560,
    "pe": 23.868,
-   "fpe": 18.8381,
+   "fpe": 18.8754,
    "eps": 19.16,
-   "feps": 24.2758,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -970,9 +983,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3457687486464,
-   "pe": 14.702,
+   "pe": 14.6867,
    "fpe": 18.1846,
-   "eps": 19.13,
+   "eps": 19.15,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1014,9 +1027,9 @@
    "industry": "Internet Retail",
    "ccy": "USD",
    "mcap": 2919763279872,
-   "pe": 21.811,
+   "pe": 21.8286,
    "fpe": 24.7014,
-   "eps": 12.38,
+   "eps": 12.37,
    "feps": 10.9314,
    "revTTM": 797455024128,
    "netIncome": 134779002880,
@@ -1053,9 +1066,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1758681104384,
-   "pe": 22.1194,
+   "pe": 21.976,
    "fpe": 14.4931,
-   "eps": 15.33,
+   "eps": 15.43,
    "feps": 23.3966,
    "revTTM": 4944817553408,
    "netIncome": 2527571476480,
@@ -1096,9 +1109,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2068939276288,
-   "fpe": 55.5513,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 45.7664,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1122,7 +1135,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 634.75
+   "pe_ns": 662.3478
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1174,9 +1187,9 @@
    "ccy": "USD",
    "mcap": 1797369888768,
    "pe": 23.9894,
-   "fpe": 19.7742,
+   "fpe": 19.7745,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1217,9 +1230,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1541536088064,
-   "fpe": 180.1348,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 180.525,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1247,7 +1260,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 433.3222
+   "pe_ns": 428.5604
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1339,9 +1352,9 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 1181778182144,
-   "pe": 43.4708,
+   "pe": 43.0617,
    "fpe": 26.0707,
-   "eps": 30.52,
+   "eps": 30.81,
    "feps": 50.8896,
    "revTTM": 86461997056,
    "netIncome": 27580000256,
@@ -1459,9 +1472,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 768879427584,
-   "pe": 6.2983,
+   "pe": 6.1341,
    "fpe": 3.2689,
-   "eps": 107.97,
+   "eps": 110.86,
    "feps": 208.0312,
    "revTTM": 183157997568,
    "netIncome": 126939996160,
@@ -1547,9 +1560,9 @@
    "industry": "Banks - Diversified",
    "ccy": "USD",
    "mcap": 810731044864,
-   "pe": 12.9305,
+   "pe": 12.8058,
    "fpe": 11.9247,
-   "eps": 23.61,
+   "eps": 23.84,
    "feps": 25.6014,
    "revTTM": 190732992512,
    "netIncome": 64526999552,
@@ -1589,9 +1602,9 @@
    "ccy": "USD",
    "mcap": 771872915456,
    "pe": 99.6517,
-   "fpe": 26.4372,
+   "fpe": 26.4189,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6529,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1628,10 +1641,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 809553231872,
-   "pe": 35.2468,
-   "fpe": 25.3459,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 34.8787,
+   "fpe": 25.3192,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1716,9 +1729,9 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 618895376384,
-   "pe": 39.1309,
+   "pe": 39.0121,
    "fpe": 22.8624,
-   "eps": 6.57,
+   "eps": 6.59,
    "feps": 11.2451,
    "revTTM": 99334995968,
    "netIncome": 16094999552,
@@ -1804,9 +1817,9 @@
    "ccy": "USD",
    "mcap": 578112454656,
    "pe": 34.7253,
-   "fpe": 28.6242,
+   "fpe": 28.6186,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1889,9 +1902,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 421217107968,
-   "pe": 15.8495,
+   "pe": 15.5414,
    "fpe": 13.2819,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1933,9 +1946,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466569887744,
-   "pe": 46.9781,
+   "pe": 47.964,
    "fpe": 41.9469,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1968,7 +1981,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1977,10 +1990,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 507295596544,
-   "pe": 138.5131,
-   "fpe": 82.0451,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 145.2,
+   "fpe": 82.0051,
+   "eps": 1.45,
+   "feps": 2.5674,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2103,7 +2116,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 9950075904,
-   "eps": -2.12,
+   "eps": -2.15,
    "feps": -1.5059,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2146,13 +2159,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 120.4592,
-   "shares": 572600000,
-   "divYield": 2.626,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2204,6 +2212,441 @@
  ],
  "news": [
   {
+   "h": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+   "w": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T12:30:29Z",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html"
+  },
+  {
+   "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "w": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T12:16:00Z",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+  },
+  {
+   "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T12:15:00Z",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+   "w": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027, face aux quotas d’importations concernant leurs voitures hybrides.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T11:45:00Z",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html"
+  },
+  {
+   "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "w": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T11:30:00Z",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "AI giants must rapidly report safety breaches under US states’ new laws",
+   "w": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+   "syms": [],
+   "src": "myFT — us",
+   "ts": "2027-01-01T11:17:08Z",
+   "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Tecnoglass a bondi de 62 % grâce au signal de Juste Valeur d’InvestingPro",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T11:11:57Z",
+   "url": "https://fr.investing.com/news/investment-ideas/tecnoglass-a-bondi-de-62--grace-au-signal-de-juste-valeur-dinvestingpro-93CH-3748892"
+  },
+  {
+   "h": "InvestingPro avait signalé la surévaluation de Vicor avant sa chute de 50%",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T11:04:26Z",
+   "url": "https://fr.investing.com/news/investment-ideas/investingpro-avait-signale-la-surevaluation-de-vicor-avant-sa-chute-de-50-93CH-3748890"
+  },
+  {
+   "h": "SOLDES DU NOUVEL AN : Les sélections d’actions IA de janvier sont EN LIGNE. Débloquez-les avec 55% de réduction",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T11:00:16Z",
+   "url": "https://fr.investing.com/news/stock-market-news/soldes-du-nouvel-an--les-actions-ia-de-janvier-disponibles-a-55-3748891"
+  },
+  {
+   "h": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+   "w": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+   "syms": [],
+   "src": "myFT — us",
+   "ts": "2027-01-01T11:00:09Z",
+   "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Fiji to turn cemeteries into solar farms",
+   "w": "City graveyards offer promising sites for power generation for industry, says minister",
+   "syms": [],
+   "src": "myFT — companies",
+   "ts": "2027-01-01T11:00:09Z",
+   "url": "https://www.ft.com/content/aa8f8209-6896-411e-b60c-175417ec71b2?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "The promise of AI in 2027",
+   "w": "Frontier models are transforming science, if we can manage the risks",
+   "syms": [],
+   "src": "myFT — companies",
+   "ts": "2027-01-01T11:00:09Z",
+   "url": "https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Energy bills rise for millions as price cap jumps by 26%",
+   "w": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2027-01-01T10:43:50Z",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+   "w": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T10:03:42Z",
+   "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html"
+  },
+  {
+   "h": "China calls on AI developers to ‘control extreme risks’",
+   "w": "Beijing publishes draft of its first comprehensive law governing the technology",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T09:18:00Z",
+   "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "TotalEnergies va investir 165,82 millions$ supplémentaires dans sa coentreprise avec Adani Green",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T09:04:34Z",
+   "url": "https://fr.investing.com/news/stock-market-news/totalenergies-va-investir-16582-millions-supplementaires-dans-sa-coentreprise-avec-adani-green-93CH-3748864"
+  },
+  {
+   "h": "Le Bitcoin reste sous les 50.000$ alors que 2027 annonce de nouvelles hausses de taux",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T08:52:26Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-reste-sous-les-50000-alors-que-2027-annonce-de-nouvelles-hausses-de-taux-3748861"
+  },
+  {
+   "h": "La Chine menace de représailles suite à l’interdiction américaine des véhicules chinois",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T08:18:42Z",
+   "url": "https://fr.investing.com/news/economy-news/la-chine-menace-de-represailles-suite-a-linterdiction-americaine-des-vehicules-chinois-3748859"
+  },
+  {
+   "h": "Chinese court declares Evergrande onshore unit bankrupt",
+   "w": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T08:16:17Z",
+   "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "w": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2027-01-01T08:05:30Z",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+  },
+  {
+   "h": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+   "w": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T07:18:57Z",
+   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
+  },
+  {
+   "h": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T06:48:00.102242Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year"
+  },
+  {
+   "h": "Walmart faces critical year in India with new Flipkart leadership",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T06:48:00.102242Z",
+   "url": "https://asia.nikkei.com/business/retail/walmart-faces-critical-year-in-india-with-new-flipkart-leadership"
+  },
+  {
+   "h": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T06:48:00.102242Z",
+   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers"
+  },
+  {
+   "h": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T06:48:00.102242Z",
+   "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs"
+  },
+  {
+   "h": "Xi charts 'grand blueprint' in 2027 as China cancels New Year's Eve events",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T06:48:00.102242Z",
+   "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events"
+  },
+  {
+   "h": "Ce qui change le 1er janvier pour le budget des ménages",
+   "w": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T06:16:43Z",
+   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html"
+  },
+  {
+   "h": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+   "w": "Plutôt que de taxer les robots ou la fortune, l’ancien ministre des finances grec propose, dans une tribune au « Monde », de récupérer directement des titres de ces entreprises au sein d’un fonds public afin de redistribuer un dividende universel aux citoyens.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T06:00:06Z",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html"
+  },
+  {
+   "h": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "w": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2027-01-01T05:01:01Z",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+  },
+  {
+   "h": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+   "w": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+   "syms": [
+    "CL"
+   ],
+   "src": "myFT — europe",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Robotaxis to arrive in London in 2027",
+   "w": "Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+   "w": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Farage is down but he is not yet out",
+   "w": "The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
+   "w": "Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "w": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Kering chief’s comments could breach code of ethics, experts say",
+   "w": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
+   "syms": [],
+   "src": "myFT — companies",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
+   "w": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
+   "syms": [],
+   "src": "myFT — companies",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "This is the year to celebrate our humanity",
+   "w": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
+   "syms": [],
+   "src": "myFT — technology",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+   "w": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+   "syms": [],
+   "src": "myFT — europe",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "UN tax chief pushes for global deal on digital services",
+   "w": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Scottish house prices forecast to rise faster than rest of UK in 2027",
+   "w": "Sellers’ asking prices will rise 2% in Scotland next year compared with an average decline of 1% across Britain",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "The world in business for 2027",
+   "w": "Where power, profits and pressure points are likely to emerge across key sectors",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "British households on track to use just 6% less gas in 10 years in net zero blow",
+   "w": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Pay for top cyber security chiefs surges 50% as AI threats mount",
+   "w": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
+   "syms": [],
+   "src": "myFT — financials",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "What’s next in fashion in 2027?",
+   "w": "From the race to dress AI’s newly minted billionaires to the return of the knee-length skirt and analogue, our writers on the big shifts set to define the year ahead",
+   "syms": [],
+   "src": "myFT — companies",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/74521407-4af8-4424-a1e5-5a9f74e3291c?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Can AI defence hotshot Helsing keep up its impressive altitude?",
+   "w": "The European ‘neo prime’ looks expensive for a defence company, even for a maker of intelligent hardware",
+   "syms": [],
+   "src": "myFT — companies",
+   "ts": "2027-01-01T05:00:09Z",
+   "url": "https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "NIO annonce une baisse de 26 % de ses livraisons de véhicules électriques en décembre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T04:46:48Z",
+   "url": "https://fr.investing.com/news/stock-market-news/nio-annonce-une-baisse-de-26--de-ses-livraisons-de-vehicules-electriques-en-decembre-93CH-3748857"
+  },
+  {
+   "h": "Les livraisons de XPENG bondissent de 61% en décembre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T04:46:13Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-xpeng-bondissent-de-61-en-decembre-93CH-3748856"
+  },
+  {
+   "h": "Les livraisons de Li Auto chutent de 6% en décembre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T04:46:12Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-li-auto-chutent-de-6-en-decembre-93CH-3748855"
+  },
+  {
+   "h": "Anthropic admet que Claude a envoyé des données d’utilisateurs à un tiers",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T04:11:34Z",
+   "url": "https://fr.investing.com/news/stock-market-news/anthropic-admet-que-claude-a-envoye-des-donnees-dutilisateurs-a-un-tiers-3748854"
+  },
+  {
+   "h": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "w": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2027-01-01T04:10:27Z",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "h": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
    "w": "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euros en un an.",
    "syms": [
@@ -2223,7 +2666,7 @@
   },
   {
    "h": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-   "w": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+   "w": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
    "syms": [],
    "src": "myFT — world",
    "ts": "2027-01-01T03:19:36Z",
@@ -2231,16 +2674,8 @@
    "mine": 1
   },
   {
-   "h": "Un administrateur de SailPoint vend des actions pour 378.450$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T03:01:59Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-sailpoint-vend-des-actions-pour-378450-93CH-3748850"
-  },
-  {
    "h": "Trump says ‘nothing imminent’ on Iran",
-   "w": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes",
+   "w": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
    "syms": [
     "BRENT"
    ],
@@ -2250,54 +2685,12 @@
    "mine": 1
   },
   {
-   "h": "Le directeur de DSS, Chan Heng Fai Ambrose, déclare des transactions boursières",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T02:47:15Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-dss-chan-heng-fai-ambrose-declare-des-transactions-boursieres-93CH-3748848"
-  },
-  {
-   "h": "Un dirigeant de Walmart cède des actions pour 142.600$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T02:46:39Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-walmart-cede-des-actions-pour-142600-93CH-3748847"
-  },
-  {
-   "h": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+   "h": "Washington augmente les droits de douane sur les véhicules provenant du Canada ; Ottawa dénonce des mesures « injustifiées »",
    "w": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2027-01-01T01:56:56Z",
+   "ts": "2027-01-01T01:56:54Z",
    "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
-  },
-  {
-   "h": "ARK de Cathie Wood vend Amazon, achète Bullish et Coinbase",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T01:18:42Z",
-   "url": "https://fr.investing.com/news/company-news/ark-de-cathie-wood-vend-amazon-achete-bullish-et-coinbase-93CH-3748846"
-  },
-  {
-   "h": "Glenbrook Capital achète pour 41.454$ d’actions SenesTech",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T01:16:58Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/glenbrook-capital-achete-pour-41454-dactions-senestech-93CH-3748845"
-  },
-  {
-   "h": "Les négociations de coentreprise de Seabridge Gold pour KSM échouent, le prêt est prolongé",
-   "w": "",
-   "syms": [
-    "XAU"
-   ],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T01:09:31Z",
-   "url": "https://fr.investing.com/news/company-news/les-negociations-de-coentreprise-de-seabridge-gold-pour-ksm-echouent-le-pret-est-prolonge-93CH-3748844"
   },
   {
    "h": "Why China is worried about AI’s encryption threat",
@@ -2305,7 +2698,7 @@
    "syms": [
     "BTC"
    ],
-   "src": "myFT — world",
+   "src": "myFT — technology",
    "ts": "2027-01-01T01:00:17Z",
    "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
    "mine": 1
@@ -2314,75 +2707,19 @@
    "h": "Lighter beer hits the spot as Australians cut back on booze",
    "w": "Coopers, the country’s biggest locally owned brewer, is thriving despite a decline in alcohol consumption",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — asia pacific",
    "ts": "2027-01-01T00:55:13Z",
    "url": "https://www.ft.com/content/c6202b73-e23b-44e2-831e-3607ac971c2f?syn-25a6b1a6=1",
    "mine": 1
   },
   {
-   "h": "Nirmal Bastola acquiert pour 20.000$ d’actions SRX Global",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T00:46:49Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/nirmal-bastola-acquiert-pour-20000-dactions-srx-global-93CH-3748842"
-  },
-  {
-   "h": "L’excédent commercial de la Corée du Sud atteint un record en décembre",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T00:09:49Z",
-   "url": "https://fr.investing.com/news/economic-indicators/lexcedent-commercial-de-la-coree-du-sud-atteint-un-record-en-decembre-3748841"
-  },
-  {
    "h": "Law firm fired lawyer accused of targeting US diplomats for China",
    "w": "WilmerHale says it is co-operating with an official investigation",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2027-01-01T00:09:43Z",
    "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "MedX Health propose un placement privé de billets convertibles de 6,35 M$ CA",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T00:05:39Z",
-   "url": "https://fr.investing.com/news/company-news/medx-health-propose-un-placement-prive-de-billets-convertibles-de-635-m-ca-93CH-3748839"
-  },
-  {
-   "h": "Aon annonce des changements de direction et des mises à jour de rémunération",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T00:00:03Z",
-   "url": "https://fr.investing.com/news/sec-filings/aon-annonce-des-changements-de-direction-et-des-mises-a-jour-de-remuneration-93CH-3748838"
-  },
-  {
-   "h": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "w": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-31T23:49:15Z",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "w": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T23:45:00Z",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
-  },
-  {
-   "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T23:31:00Z",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
   },
   {
    "h": "Trump hikes Canada auto tariffs to 35%",
@@ -2391,14 +2728,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-31T23:22:08Z",
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-  },
-  {
-   "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "w": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T23:15:00Z",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
   },
   {
    "h": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
@@ -2414,7 +2743,7 @@
    "syms": [
     "BRENT"
    ],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-31T23:03:47Z",
    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
    "mine": 1
@@ -2444,22 +2773,6 @@
    "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027"
   },
   {
-   "h": "Kora Systems bets on AI-native OS for programmers, content creators",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T22:07:17.723443Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators"
-  },
-  {
-   "h": "Japan job experience game app developer seeks growth in Southeast Asia",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T22:07:17.723443Z",
-   "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia"
-  },
-  {
    "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
    "w": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
    "syms": [],
@@ -2473,7 +2786,7 @@
    "syms": [
     "SPX"
    ],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-31T21:03:17Z",
    "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
    "mine": 1
@@ -2500,7 +2813,7 @@
    "h": "Copper surges after Trump imposes new tariff",
    "w": "15% levy on refined metal imports due to take effect from January 1",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-31T20:31:21Z",
    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
    "mine": 1
@@ -2557,12 +2870,12 @@
    "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
   },
   {
-   "h": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "w": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+   "h": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+   "w": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027, a annoncé Matignon, jeudi 31 décembre.",
    "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T18:06:35Z",
-   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-31T18:01:20Z",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html"
   },
   {
    "h": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
@@ -2615,30 +2928,12 @@
    "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet"
   },
   {
-   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-   "w": "",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T17:45:18.458270Z",
-   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
-  },
-  {
-   "h": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "w": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T17:37:44Z",
-   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
-  },
-  {
    "h": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
    "w": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&amp;A law is inapplicable",
    "syms": [
     "NVDA"
    ],
-   "src": "myFT — world",
+   "src": "myFT — us",
    "ts": "2026-12-31T17:32:38Z",
    "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
    "mine": 1
@@ -2684,14 +2979,6 @@
    "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
   },
   {
-   "h": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
-   "w": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T15:53:04Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
-  },
-  {
    "h": "The AI Shift: Our predictions for impact on jobs and work in 2027",
    "w": "And how our 2026 bets did",
    "syms": [],
@@ -2717,40 +3004,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
-   "w": "Le président américain accuse cet argent de financer le terrorisme, alors que de nombreuses familles en dépendent dans un pays où l’aide humanitaire s’est effondrée depuis 2024. Pour contourner la mesure, les transferts pourraient désormais s’effectuer en liquide et par des réseaux informels.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T15:00:00Z",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html"
-  },
-  {
-   "h": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-   "w": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T15:00:00Z",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
-  },
-  {
-   "h": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-   "w": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T14:37:45Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
-  },
-  {
-   "h": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
-   "w": "Sébastien Lecornu a appelé à « la plus grande prudence, notamment lors des retours de réveillon ». « Il est essentiel de limiter les déplacements dans les départements concernés et de respecter les consignes des autorités », a-t-il ajouté.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T13:09:10Z",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html"
-  },
-  {
    "h": "My top 10 investing ‘duhs’ of 2026",
    "w": "Always obvious in retrospect, these universal notes to self are still good to remember",
    "syms": [],
@@ -2763,48 +3016,16 @@
    "h": "What horses, rubber and engineers taught China about supply chains",
    "w": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — economy",
    "ts": "2026-12-31T13:00:07Z",
    "url": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
    "mine": 1
   },
   {
-   "h": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
-   "w": "« La peur du déclassement français » (7/10). La désindustrialisation en France, qui s’était arrêtée pendant une décennie, a repris depuis trois ans. En Europe, elle touche maintenant jusqu’à l’Allemagne. Et les objectifs de réindustrialisation de la Commission européenne semblent hors de portée.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T13:00:05Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html"
-  },
-  {
-   "h": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-   "w": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T13:00:02Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html"
-  },
-  {
-   "h": "Takaichi's reelection bid tested by inflation, local elections, scandals",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T12:16:51.669381Z",
-   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
-  },
-  {
-   "h": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T12:16:51.669381Z",
-   "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco"
-  },
-  {
    "h": "Energy bills forecast to drop by just 1% in spring after big rise in January",
    "w": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — economy",
    "ts": "2026-12-31T12:09:40Z",
    "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
    "mine": 1
@@ -2816,15 +3037,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-31T12:06:55Z",
    "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Happy families make better businesses",
-   "w": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
-   "syms": [],
-   "src": "myFT — companies",
-   "ts": "2026-12-31T12:00:08Z",
-   "url": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
-   "mine": 1
   },
   {
    "h": "Channel this dinosaur if you want to compete with China and the US",
@@ -2841,7 +3053,7 @@
    "syms": [
     "SPX"
    ],
-   "src": "myFT — companies",
+   "src": "myFT — markets",
    "ts": "2026-12-31T11:00:07Z",
    "url": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
    "mine": 1
@@ -2850,227 +3062,18 @@
    "h": "Q&A: What happens next if you’re in line for car finance compensation?",
    "w": "The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.",
    "syms": [],
-   "src": "myFT — companies",
+   "src": "myFT — markets",
    "ts": "2026-12-31T10:59:42Z",
    "url": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
    "mine": 1
   },
   {
-   "h": "Household energy bills forecast to fall in spring - but by just 1%",
-   "w": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-31T09:21:59Z",
-   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "h": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
    "w": "Cyber attacks at Woolworths forced the shutdown of online sales and left many produce sections empty",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — technology",
    "ts": "2026-12-31T06:00:44Z",
    "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
-   "mine": 1
-  },
-  {
-   "h": "Year in a word: hawkish",
-   "w": "2026 has seen a sharply higher interest rate outlook in the US and beyond",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2026-12-31T05:30:07Z",
-   "url": "https://www.ft.com/content/2aaffb47-efd1-45f4-ba46-36ed8a76c866",
-   "mine": 1
-  },
-  {
-   "h": "Cuba isolated as traditional Latin allies shift to the right",
-   "w": "Supporters in the region have given the island little more than warm words and rhetoric",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-31T05:00:36Z",
-   "url": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Sixth Street and Bayview frontrunners for Aldermore acquisition",
-   "w": "US private capital duo in exclusive talks to buy mortgage and motor finance lender from FirstRand",
-   "syms": [],
-   "src": "myFT — banks",
-   "ts": "2026-12-31T05:00:36Z",
-   "url": "https://www.ft.com/content/bdc7ea55-daa6-40e7-9bc5-787de51f641d?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Test your knowledge of this year’s biggest corporate stories",
-   "w": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-31T05:00:28Z",
-   "url": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "UK stocks’ biggest winners and losers of 2026",
-   "w": "‘Picks and shovels’ suppliers to AI companies shone, along with the FTSE’s champions in oil and gas",
-   "syms": [
-    "BRENT",
-    "UKX"
-   ],
-   "src": "myFT — world uk",
-   "ts": "2026-12-31T05:00:28Z",
-   "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "It’s time to give maverick climate technologies a chance",
-   "w": "Sci-fi solutions are no replacement for decarbonisation, but they might help buy some time",
-   "syms": [],
-   "src": "myFT — economy",
-   "ts": "2026-12-31T05:00:28Z",
-   "url": "https://www.ft.com/content/02eb1468-3784-48ae-b550-7b6cfb2f1f18?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Humans are still needed as AI credit analysis accelerates",
-   "w": "Even the best tool cannot replace the need for a reader’s own understanding of local documents",
-   "syms": [],
-   "src": "myFT — financials",
-   "ts": "2026-12-31T05:00:28Z",
-   "url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
-   "mine": 1
-  },
-  {
-   "h": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-   "w": "Managers are on track for their worst year since 2022 tech stock sell-off",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-31T05:00:27Z",
-   "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "The world’s most complex tax system is going to get simpler. Just not yet",
-   "w": "Overhaul of Brazil’s labyrinthine consumption levies due to be implemented in earnest from 2027",
-   "syms": [],
-   "src": "myFT — economy",
-   "ts": "2026-12-31T05:00:27Z",
-   "url": "https://www.ft.com/content/89cc64cd-8352-4186-a030-621b1ac00e61?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "2027 will be the year of the AI gadget",
-   "w": "OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world",
-   "syms": [],
-   "src": "myFT — companies",
-   "ts": "2026-12-31T05:00:27Z",
-   "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Should we marry for tax and legal reasons?",
-   "w": "I want the wedding but not the legal marriage — but would this mean giving up too many benefits?",
-   "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-12-31T05:00:19Z",
-   "url": "https://www.ft.com/content/318680fc-f961-4d73-8f5f-d63a8b19a0d7?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "The new faces of American populism",
-   "w": "Blue-collar Democrats are taking on Washington",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-31T05:00:19Z",
-   "url": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Year in a word: Middle power",
-   "w": "Countries look for alliances and influence in the G2 world of China and America",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-31T05:00:19Z",
-   "url": "https://www.ft.com/content/192edf9f-9911-4572-b393-0d09c65fb3ae?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Data centre developers pay up to win support from locals",
-   "w": "Groups are increasingly offering cheques to households or bringing residents on payroll as advocates",
-   "syms": [],
-   "src": "myFT — us",
-   "ts": "2026-12-31T05:00:19Z",
-   "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Offshore wind developers threaten to cancel or delay European projects",
-   "w": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
-   "syms": [],
-   "src": "myFT — energy",
-   "ts": "2026-12-31T05:00:19Z",
-   "url": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Predictions for the world in 2027",
-   "w": "FT writers’ predictions on topics ranging from the likelihood of a Trump impeachment to whether Manchester City will be relegated",
-   "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-12-31T05:00:18Z",
-   "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
-   "mine": 1
-  },
-  {
-   "h": "‘Fortress Europe’ creates hostile trading conditions for UK business",
-   "w": "Former government officials warn EU protectionist policies will put British companies at disadvantage",
-   "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-12-31T05:00:18Z",
-   "url": "https://www.ft.com/content/7dd7223a-8755-4724-9b99-b2f9f89ebdbe?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Fines from UK financial watchdog fall to lowest level since 2007",
-   "w": "Drop comes despite regulator’s commitment to deter fraud and other misconduct",
-   "syms": [],
-   "src": "myFT — financials",
-   "ts": "2026-12-31T05:00:18Z",
-   "url": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "European consumers turn away from Chinese smartphones",
-   "w": "Rising memory chip prices hit manufacturers in low-cost handset market",
-   "syms": [],
-   "src": "myFT — technology",
-   "ts": "2026-12-31T05:00:17Z",
-   "url": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440",
-   "mine": 1
-  },
-  {
-   "h": "He is Elon Musk’s favourite UK politician. Can Rupert Lowe have an influence?",
-   "w": "Founder of far-right Restore Britain is drawing voters away from Nigel Farage’s Reform UK",
-   "syms": [],
-   "src": "myFT — world uk",
-   "ts": "2026-12-31T05:00:10Z",
-   "url": "https://www.ft.com/content/8389bfc6-4c1f-4014-8107-0a912465021f?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Activist short sellers enjoy revival as AI trade unravels",
-   "w": "Biggest fall since 2022 in shares of companies targeted by campaigners",
-   "syms": [],
-   "src": "myFT — financials",
-   "ts": "2026-12-31T05:00:09Z",
-   "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "UK property groups celebrate an unhappy anniversary",
-   "w": "Investors have not received many happy returns",
-   "syms": [],
-   "src": "myFT — europe",
-   "ts": "2026-12-31T05:00:08Z",
-   "url": "https://www.ft.com/content/7f6ec274-5339-4dac-a9d2-b18561ffae03?syn-25a6b1a6=1",
    "mine": 1
   }
  ],
