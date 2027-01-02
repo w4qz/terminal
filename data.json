@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:35:42.804446Z",
+ "generated_at": "2027-01-02T01:40:49.359926Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -551,17 +551,18 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0552,
+   "p": 1.0544,
    "prev": 1.0597,
-   "chg": -0.0045,
-   "pct": -0.43,
+   "chg": -0.0053,
+   "pct": -0.5,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2027-01-01T04:30:00Z",
+   "ts": "2027-01-01T22:30:00Z",
    "open": 1.0552,
-   "lo": 1.0552,
+   "lo": 1.0544,
    "hi": 1.0552,
    "h": [
+    1.088293,
     1.085847,
     1.08441,
     1.081315,
@@ -582,8 +583,7 @@
     1.069839,
     1.067578,
     1.062925,
-    1.059715,
-    1.055186
+    1.059715
    ]
   },
   "USDJPY": {
@@ -591,13 +591,14 @@
    "prev": 162.427,
    "chg": 0.123,
    "pct": 0.08,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2027-01-01T20:35:42.804446Z",
+   "ts": "2027-01-01T22:00:00Z",
    "open": 162.864,
    "lo": 162.55,
    "hi": 162.864,
    "h": [
+    159.61,
     160.71,
     160.58,
     160.93,
@@ -618,22 +619,22 @@
     161.91,
     162.58,
     162.74,
-    162.43,
-    162.55
+    162.43
    ]
   },
   "GBPUSD": {
-   "p": 1.2667,
+   "p": 1.2677,
    "prev": 1.2701,
-   "chg": -0.0034,
-   "pct": -0.27,
+   "chg": -0.0024,
+   "pct": -0.19,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2027-01-01T04:45:00Z",
+   "ts": "2027-01-01T22:30:00Z",
    "open": 1.2667,
    "lo": 1.2667,
-   "hi": 1.2667,
+   "hi": 1.2677,
    "h": [
+    1.304121,
     1.301524,
     1.301727,
     1.29658,
@@ -654,8 +655,7 @@
     1.278593,
     1.277792,
     1.273237,
-    1.270083,
-    1.266689
+    1.270083
    ]
   },
   "DXY": {
@@ -806,17 +806,17 @@
    ]
   },
   "BTC": {
-   "p": 48864.4297,
+   "p": 47154.9688,
    "prev": 49323.1875,
-   "chg": -458.7578,
-   "pct": -0.93,
+   "chg": -2168.2188,
+   "pct": -4.4,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T20:35:42.804446Z",
-   "open": 49322.4375,
-   "lo": 48735.4883,
-   "hi": 49581.5977,
-   "vol": 14067631104,
+   "ts": "2027-01-02T01:40:49.359926Z",
+   "open": 47337.4414,
+   "lo": 46574.4062,
+   "hi": 47337.4414,
+   "vol": 18184527872,
    "h": [
     46930.45,
     47602.06,
@@ -839,7 +839,7 @@
     48033.08,
     49938.2,
     49323.19,
-    48864.43
+    47154.97
    ]
   }
  },
@@ -1603,9 +1603,9 @@
    "ccy": "USD",
    "mcap": 771872915456,
    "pe": 99.6517,
-   "fpe": 26.4189,
+   "fpe": 26.3952,
    "eps": 4.68,
-   "feps": 17.6529,
+   "feps": 17.6688,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -2213,12 +2213,101 @@
  ],
  "news": [
   {
+   "h": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "w": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "syms": [
+    "BRENT",
+    "CL",
+    "BTC"
+   ],
+   "src": "MarketWatch",
+   "ts": "2027-01-02T01:16:00Z",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Trump says the U.S. has launched airstrikes against Iran",
+   "w": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2027-01-02T01:10:11Z",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+  },
+  {
+   "h": "US and Israel launch new strikes on Iran as Middle East war reignites",
+   "w": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T23:14:46Z",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+   "mine": 1
+  },
+  {
+   "h": "Explosions rock Tehran and other Iranian cities",
+   "w": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "myFT — world",
+   "ts": "2027-01-01T23:02:04Z",
+   "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "w": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+   "syms": [],
+   "src": "myFT — world",
+   "ts": "2027-01-01T21:57:45Z",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "mine": 1
+  },
+  {
+   "h": "Les meilleures valeurs américaines multi-industrie et construction de Citi",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T21:54:27Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/les-meilleures-valeurs-americaines-multiindustrie-et-construction-de-citi-3748928"
+  },
+  {
    "h": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
    "w": "“After we married, we both started saving for retirement.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2027-01-01T20:30:00Z",
    "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Indian educator known for his 'Super 30' program takes math crusade online",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T19:40:49.359926Z",
+   "url": "https://asia.nikkei.com/business/education/indian-educator-known-for-his-super-30-program-takes-math-crusade-online"
+  },
+  {
+   "h": "Japan's top banks rethink customer data retention as AI threats grow",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T19:40:49.359926Z",
+   "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow"
+  },
+  {
+   "h": "Global plastic waste treaty could exclude manufacturing curbs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T19:40:49.359926Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs"
+  },
+  {
+   "h": "At 60, a divided ASEAN is still Southeast Asia's best bet",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T19:40:49.359926Z",
+   "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet"
   },
   {
    "h": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
@@ -2230,16 +2319,7 @@
    "mine": 1
   },
   {
-   "h": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-   "w": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-   "syms": [],
-   "src": "myFT — world",
-   "ts": "2027-01-01T18:31:22Z",
-   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Un camion explose dans l’East Village de Manhattan, blessant 7 personnes",
+   "h": "Un camion explose dans l’East Village à Manhattan : 8 blessés",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
@@ -2360,19 +2440,11 @@
    "mine": 1
   },
   {
-   "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "w": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T15:45:00Z",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
-  },
-  {
    "h": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
    "w": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2027-01-01T15:00:08Z",
+   "ts": "2027-01-01T15:00:07Z",
    "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
   },
   {
@@ -2561,7 +2633,7 @@
    "url": "https://fr.investing.com/news/stock-market-news/totalenergies-va-investir-16582-millions-supplementaires-dans-sa-coentreprise-avec-adani-green-93CH-3748864"
   },
   {
-   "h": "Le Bitcoin reste sous les 50.000$ alors que 2027 annonce de nouvelles hausses de taux",
+   "h": "Bitcoin débute 2027 en baisse, les hausses de taux pèsent encore",
    "w": "",
    "syms": [
     "BTC"
@@ -2571,14 +2643,6 @@
    "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-reste-sous-les-50000-alors-que-2027-annonce-de-nouvelles-hausses-de-taux-3748861"
   },
   {
-   "h": "La Chine menace de représailles suite à l’interdiction américaine des véhicules chinois",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T08:18:42Z",
-   "url": "https://fr.investing.com/news/economy-news/la-chine-menace-de-represailles-suite-a-linterdiction-americaine-des-vehicules-chinois-3748859"
-  },
-  {
    "h": "Chinese court declares Evergrande onshore unit bankrupt",
    "w": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
    "syms": [],
@@ -2586,14 +2650,6 @@
    "ts": "2027-01-01T08:16:17Z",
    "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
    "mine": 1
-  },
-  {
-   "h": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "w": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2027-01-01T08:05:30Z",
-   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
   },
   {
    "h": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
@@ -2618,14 +2674,6 @@
    "src": "Nikkei Asia",
    "ts": "2027-01-01T06:48:00.102242Z",
    "url": "https://asia.nikkei.com/business/retail/walmart-faces-critical-year-in-india-with-new-flipkart-leadership"
-  },
-  {
-   "h": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T06:48:00.102242Z",
-   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers"
   },
   {
    "h": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
@@ -2685,7 +2733,7 @@
    "h": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
    "w": "Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — world uk",
    "ts": "2027-01-01T05:00:19Z",
    "url": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1",
    "mine": 1
@@ -2694,7 +2742,7 @@
    "h": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
    "w": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
    "syms": [],
-   "src": "myFT — world",
+   "src": "myFT — economy",
    "ts": "2027-01-01T05:00:19Z",
    "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
    "mine": 1
@@ -2909,22 +2957,6 @@
    "url": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities"
   },
   {
-   "h": "Asian chain restaurants in Germany see room for growth",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T22:07:17.723443Z",
-   "url": "https://asia.nikkei.com/business/business-trends/asian-chain-restaurants-in-germany-see-room-for-growth"
-  },
-  {
-   "h": "Editor's Choice: My predictions for Asia in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T22:07:17.723443Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027"
-  },
-  {
    "h": "US stocks post slim gains in worst year since 2022",
    "w": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
    "syms": [
@@ -2982,20 +3014,12 @@
    "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
   },
   {
-   "h": "Sara Duterte ouster revives Philippines' 'revenge politics'",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T17:45:18.458270Z",
-   "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics"
-  },
-  {
    "h": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
    "w": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&amp;A law is inapplicable",
    "syms": [
     "NVDA"
    ],
-   "src": "myFT — us",
+   "src": "myFT — technology sector",
    "ts": "2026-12-31T17:32:38Z",
    "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
    "mine": 1
@@ -3047,24 +3071,6 @@
    "src": "myFT — europe",
    "ts": "2026-12-31T13:00:07Z",
    "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
-   "mine": 1
-  },
-  {
-   "h": "What horses, rubber and engineers taught China about supply chains",
-   "w": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
-   "syms": [],
-   "src": "myFT — economy",
-   "ts": "2026-12-31T13:00:07Z",
-   "url": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
-   "mine": 1
-  },
-  {
-   "h": "Energy bills forecast to drop by just 1% in spring after big rise in January",
-   "w": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
-   "syms": [],
-   "src": "myFT — economy",
-   "ts": "2026-12-31T12:09:40Z",
-   "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
    "mine": 1
   },
   {
